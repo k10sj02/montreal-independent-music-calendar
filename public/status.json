@@ -1,13 +1,14 @@
 {
-  "generated": "2026-11-30T21:15:46.665734-05:00",
-  "count": 211,
-  "cancelled": 31,
+  "generated": "2026-12-01T21:42:41.835144-05:00",
+  "count": 215,
+  "cancelled": 32,
   "sources": {
-    "venues-and-festivals": 67,
+    "venues-and-festivals": 68,
     "ckut": 0,
     "quai-des-brumes": 2,
-    "electronic-and-raves": 99,
-    "underground-venues": 73
+    "electronic-and-raves": 99
   },
-  "errors": {}
+  "errors": {
+    "underground-venues": "Client error '429 Too Many Requests' for url 'https://wherehouse.dev/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  }
 }
