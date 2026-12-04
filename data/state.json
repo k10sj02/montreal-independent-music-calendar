@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-03T02:31:18.600273-05:00",
+  "updated": "2026-12-04T02:58:04.881111-05:00",
   "events": {
-    "42a834da51d14118f2af8e515e0c@montreal-independent-music": {
-      "source": "has-things",
-      "source_id": "3e301164-d3f6-4be1-9c57-6226d61581c8",
-      "title": "The Veg Launch Party",
-      "start": "2026-12-02T19:00:00-05:00",
-      "end": null,
-      "venue": "La Sotterenea",
-      "address": "4848 boul. Saint-Laurent, Montréal, QC",
-      "url": "https://www.venuepilot.co/en/events/204474/orders/new",
-      "description": "Data: Has Things (hasthings.com), ODbL 1.0",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "0ed1f757601e59388062aa5f9afb@montreal-independent-music": {
-      "source": "has-things",
-      "source_id": "88e233e8-02ea-4b70-b99f-71c160d0f119",
-      "title": "Dogtown, ft. Doodad",
-      "start": "2026-12-02T20:00:00-05:00",
-      "end": null,
-      "venue": "P'tit Ours",
-      "address": "5589 av. du Parc, Montréal, QC",
-      "url": "https://www.venuepilot.co/en/events/199406/orders/new",
-      "description": "Data: Has Things (hasthings.com), ODbL 1.0",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3a4294215f9e26ff0e2a6ece41a5@montreal-independent-music": {
-      "source": "has-things",
-      "source_id": "f47703eb-21bb-4139-92e2-34520c390a52",
-      "title": "Rachella Wred, Couvo & Kerri",
-      "start": "2026-12-02T20:00:00-05:00",
-      "end": null,
-      "venue": "Casa del Popolo",
-      "address": "4873 boul. Saint-Laurent, Montréal, QC",
-      "url": "https://www.venuepilot.co/en/events/193896/orders/new",
-      "description": "Data: Has Things (hasthings.com), ODbL 1.0",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "02c639746bf9949c452efbbcf77f@montreal-independent-music": {
       "source": "has-things",
       "source_id": "518b0cb0-db4e-48a3-8e87-8afbcaa317ae",
@@ -303,7 +264,7 @@
     "161d67821b765728e65d3aaa8a1d@montreal-independent-music": {
       "source": "has-things",
       "source_id": "f95ba4da-ef3f-4b60-b224-c01a8670b52d",
-      "title": "Scott Helman",
+      "title": "Scott Helman + CJ Wiley",
       "start": "2026-12-08T20:00:00-05:00",
       "end": null,
       "venue": "La Sala Rossa",
@@ -664,6 +625,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "ad9e406acab599e55f2de4db986c@montreal-independent-music": {
+      "source": "has-things",
+      "source_id": "0f601085-d8ec-4cf9-937e-5f65777bea5c",
+      "title": "Punch Club 163 MTL",
+      "start": "2026-12-18T21:00:00-05:00",
+      "end": null,
+      "venue": "La Sala Rossa",
+      "address": "4848 boul. Saint-Laurent, Montréal, QC",
+      "url": "https://lepointdevente.com/billets/lpc261218001",
+      "description": "Data: Has Things (hasthings.com), ODbL 1.0",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "1d48f0e16e97d263eb7c1f20c8ad@montreal-independent-music": {
       "source": "has-things",
       "source_id": "22e3e22a-acf1-4c7e-b16d-585c14f966c3",
@@ -885,32 +859,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "20aa6dac2af46ca9e4d47eaaf7c6@montreal-independent-music": {
-      "source": "quai-des-brumes",
-      "source_id": "5336",
-      "title": "5@7 Vernissage – Stefano Corbo",
-      "start": "2026-12-03T17:00:00-05:00",
-      "end": null,
-      "venue": "Quai des Brumes",
-      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
-      "url": "https://quaidesbrumes.ca/evenements/57-vernissage-stefano-corbo/",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f3209740495e2ef7e77342238323@montreal-independent-music": {
-      "source": "quai-des-brumes",
-      "source_id": "5338",
-      "title": "Yamato & la fin du monde + Canette",
-      "start": "2026-12-03T21:00:00-05:00",
-      "end": null,
-      "venue": "Quai des Brumes",
-      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
-      "url": "https://quaidesbrumes.ca/evenements/yamato-la-fin-du-monde-canette/",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "ddb3d9234a6598793c4b00135e3b@montreal-independent-music": {
       "source": "quai-des-brumes",
       "source_id": "5294",
@@ -1041,68 +989,29 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "f8797c163c5c636fc461cd23aefb@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2627",
-      "title": "Échange Nocturne",
-      "start": "2026-12-03T18:00:00-05:00",
+    "e4d24d65039b601856fad12b04c3@montreal-independent-music": {
+      "source": "quai-des-brumes",
+      "source_id": "5360",
+      "title": "Salsalazar",
+      "start": "2026-12-11T21:00:00-05:00",
       "end": null,
-      "venue": "Atelier des chronotopies urbaines",
-      "address": "Montréal, QC",
-      "url": "https://boomboom.today/events/2627",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "venue": "Quai des Brumes",
+      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
+      "url": "https://lepointdevente.com/billets/qdb261211001?lang=fr&fbclid=IwY2xjawV8cLBleHRuA2FlbQIxMABwZG9mAWJyaWQRMWJTNUVuNWx3MTFFdDdtbkVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf4MkH0bNehd5b0zP-NqYZW6LGjtmayHlN6GcZxvoh06PhcsEYAGz0-XkK2pE_aem_s7-Z2gyu9RZ9Ac65C4hKrw",
+      "description": "Salsa, cumbia, cha-cha, et plus encore!\r\nAvec :Mikhaëlle Salazar, voixOlivier Salazar, ...",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "4bb48c6ea4d5899c03ce2e7fbf93@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2417",
-      "title": "Festival De La House",
-      "start": "2026-12-03T22:00:00-05:00",
+    "12f1f9be22869db18ca1b44db7f7@montreal-independent-music": {
+      "source": "quai-des-brumes",
+      "source_id": "5362",
+      "title": "5@7 Jazzebo",
+      "start": "2026-12-12T17:00:00-05:00",
       "end": null,
-      "venue": "Ausgang Plaza",
-      "address": "Montréal, QC",
-      "url": "https://boomboom.today/events/2417",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1f7dd015469bf405b12d89209727@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2605",
-      "title": "TANGERINE",
-      "start": "2026-12-03T22:00:00-05:00",
-      "end": null,
-      "venue": "ESC",
-      "address": "Montréal, QC",
-      "url": "https://boomboom.today/events/2605",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ae06f17bb5313f01322eb204459d@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2566",
-      "title": "RTR - Rooftop Records",
-      "start": "2026-12-03T22:30:00-05:00",
-      "end": null,
-      "venue": "Salon Daomé",
-      "address": "4465 boul. Saint-Laurent, Montréal, QC",
-      "url": "https://boomboom.today/events/2566",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "4634a37bea35c7616d15544da01f@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2551",
-      "title": "TERRELL, DJ HIDI & Bisou Bizou",
-      "start": "2026-12-03T23:00:00-05:00",
-      "end": null,
-      "venue": "Bar Datcha",
-      "address": "98 av. Laurier O, Montréal, QC",
-      "url": "https://boomboom.today/events/2551",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "venue": "Quai des Brumes",
+      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
+      "url": "https://quaidesbrumes.ca/evenements/57-jazzebo-5/",
+      "description": "Jazzebo avec invitée spéciale, la très talentueuse Olivia Norrmén-Smith à ...",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1548,6 +1457,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "4f33d201379e007311faa2444ddf@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2635",
+      "title": "DOWN2TECHNO: Every Wednesday",
+      "start": "2026-12-09T22:00:00-05:00",
+      "end": null,
+      "venue": "Le Red Room",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2635",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "05215782f37dfc6a234d32e3589f@montreal-independent-music": {
       "source": "boomboom",
       "source_id": "2494",
@@ -1713,6 +1635,19 @@
       "venue": "Blue Room",
       "address": "Montréal, QC",
       "url": "https://boomboom.today/events/2552",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f44c798a60b1400b43dfe6cfebca@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2636",
+      "title": "NWHR x Humidex Records",
+      "start": "2026-12-11T22:00:00-05:00",
+      "end": null,
+      "venue": "NWHR",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2636",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -1990,6 +1925,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "73e79e2cfa2d325876a3f2e5031b@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2637",
+      "title": "DOWN2TECHNO: Every Wednesday",
+      "start": "2026-12-16T22:00:00-05:00",
+      "end": null,
+      "venue": "Le Red Room",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2637",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "00b895fb34dffb7730f149b0e905@montreal-independent-music": {
       "source": "boomboom",
       "source_id": "2572",
@@ -2103,6 +2051,19 @@
       "venue": "Système",
       "address": "7119 rue Saint-Hubert, Montréal, QC H2S 2N1",
       "url": "https://boomboom.today/events/2562",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "64989c6edb7c02e1d1b1b35827e8@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2638",
+      "title": "NIGHTMARE BEFORE CHRISTMAS",
+      "start": "2026-12-18T22:00:00-05:00",
+      "end": null,
+      "venue": "ESC",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2638",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -2263,6 +2224,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "946d346a278bd965a8031aa642c6@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2639",
+      "title": "DOWN2TECHNO: Every Wednesday",
+      "start": "2026-12-23T22:00:00-05:00",
+      "end": null,
+      "venue": "Le Red Room",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2639",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "89ff5ae9c7ed05db319ceda34c50@montreal-independent-music": {
       "source": "boomboom",
       "source_id": "2565",
@@ -2328,6 +2302,97 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "20aa6dac2af46ca9e4d47eaaf7c6@montreal-independent-music": {
+      "source": "quai-des-brumes",
+      "source_id": "5336",
+      "title": "5@7 Vernissage – Stefano Corbo",
+      "start": "2026-12-03T17:00:00-05:00",
+      "end": null,
+      "venue": "Quai des Brumes",
+      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
+      "url": "https://quaidesbrumes.ca/evenements/57-vernissage-stefano-corbo/",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "f3209740495e2ef7e77342238323@montreal-independent-music": {
+      "source": "quai-des-brumes",
+      "source_id": "5338",
+      "title": "Yamato & la fin du monde + Canette",
+      "start": "2026-12-03T21:00:00-05:00",
+      "end": null,
+      "venue": "Quai des Brumes",
+      "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
+      "url": "https://quaidesbrumes.ca/evenements/yamato-la-fin-du-monde-canette/",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "f8797c163c5c636fc461cd23aefb@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2627",
+      "title": "Échange Nocturne",
+      "start": "2026-12-03T18:00:00-05:00",
+      "end": null,
+      "venue": "Atelier des chronotopies urbaines",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2627",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "4bb48c6ea4d5899c03ce2e7fbf93@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2417",
+      "title": "Festival De La House",
+      "start": "2026-12-03T22:00:00-05:00",
+      "end": null,
+      "venue": "Ausgang Plaza",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2417",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "1f7dd015469bf405b12d89209727@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2605",
+      "title": "TANGERINE",
+      "start": "2026-12-03T22:00:00-05:00",
+      "end": null,
+      "venue": "ESC",
+      "address": "Montréal, QC",
+      "url": "https://boomboom.today/events/2605",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "ae06f17bb5313f01322eb204459d@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2566",
+      "title": "RTR - Rooftop Records",
+      "start": "2026-12-03T22:30:00-05:00",
+      "end": null,
+      "venue": "Salon Daomé",
+      "address": "4465 boul. Saint-Laurent, Montréal, QC",
+      "url": "https://boomboom.today/events/2566",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "4634a37bea35c7616d15544da01f@montreal-independent-music": {
+      "source": "boomboom",
+      "source_id": "2551",
+      "title": "TERRELL, DJ HIDI & Bisou Bizou",
+      "start": "2026-12-03T23:00:00-05:00",
+      "end": null,
+      "venue": "Bar Datcha",
+      "address": "98 av. Laurier O, Montréal, QC",
+      "url": "https://boomboom.today/events/2551",
+      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "7d192523ada8a0c5c0a60de6e541@montreal-independent-music": {
       "source": "quai-des-brumes",
       "source_id": "5254",
@@ -2338,21 +2403,8 @@
       "address": "4481 rue Saint-Denis, Montréal, QC H2J 2L2",
       "url": "https://quaidesbrumes.ca/evenements/rachel-dara-loche-nisse-monster-niivi-2/",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "2c9cb3f87f74f8749da74099b33c@montreal-independent-music": {
-      "source": "boomboom",
-      "source_id": "2401",
-      "title": "Baby Jane - Montréal",
-      "start": "2026-12-02T19:00:00-05:00",
-      "end": null,
-      "venue": "Théâtre Fairmount, 5240 Avenue du Parc, Montreal, QC H2V 4G7",
-      "address": "Montréal, QC",
-      "url": "https://boomboom.today/events/2401",
-      "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d9234952f6250597fb39100863df@montreal-independent-music": {
       "source": "boomboom",
@@ -2364,8 +2416,8 @@
       "address": "98 av. Laurier O, Montréal, QC",
       "url": "https://boomboom.today/events/2590",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "2593bb2b512b4c52c5879ed0d65c@montreal-independent-music": {
       "source": "boomboom",
@@ -2377,8 +2429,8 @@
       "address": "Montréal, QC",
       "url": "https://boomboom.today/events/2576",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "308dda358c7b8cd8262722e63dd8@montreal-independent-music": {
       "source": "boomboom",
@@ -2390,8 +2442,8 @@
       "address": "4465 boul. Saint-Laurent, Montréal, QC",
       "url": "https://boomboom.today/events/2592",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "9b645a88c617e52966ae7cf84e9b@montreal-independent-music": {
       "source": "boomboom",
@@ -2404,7 +2456,7 @@
       "url": "https://boomboom.today/events/2591",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "15d2c45223aef9d84d286b3fb127@montreal-independent-music": {
       "source": "boomboom",
@@ -2417,7 +2469,7 @@
       "url": "https://boomboom.today/events/2593",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "908178c7055a9af4d9f55f6b70da@montreal-independent-music": {
       "source": "boomboom",
@@ -2430,7 +2482,7 @@
       "url": "https://boomboom.today/events/2599",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "441e85c06c9c05fef2da7b2c7e21@montreal-independent-music": {
       "source": "boomboom",
@@ -2443,7 +2495,7 @@
       "url": "https://boomboom.today/events/1778",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "7104d93c6261c1d142446384f6e0@montreal-independent-music": {
       "source": "boomboom",
@@ -2456,20 +2508,7 @@
       "url": "https://boomboom.today/events/1719",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "f69f569898081082f4b456b984f9@montreal-independent-music": {
-      "source": "wherehouse",
-      "source_id": "0cd9bf5a-f13e-4db5-ac4e-f32816d21a1e",
-      "title": "Down2Techno",
-      "start": "2026-12-02T22:00:00-05:00",
-      "end": null,
-      "venue": "Le Red Room",
-      "address": "2037 Rue Saint-Denis, Montreal, QC",
-      "url": "https://leredroom.com/evenements/",
-      "description": "Techno · Down2Techno is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
-      "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "5106f45054153cadcdbebf792b55@montreal-independent-music": {
       "source": "wherehouse",
@@ -2482,7 +2521,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Other · Groove pour la cause is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "7ee2360ee74fee3417ce69885123@montreal-independent-music": {
       "source": "wherehouse",
@@ -2495,7 +2534,7 @@
       "url": "https://app.discotech.me/events/38324838-terrell-dj-hidi-and-bisou-bizou-at-bar-datcha",
       "description": "Hip-Hop · Buy tickets, bottle service & guest list for Terrell, DJ Hidi & Bisou Bizou at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "d8314cb4e3df610d8b730bfe8495@montreal-independent-music": {
       "source": "wherehouse",
@@ -2508,7 +2547,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Other · AVY DUBZ [USA] + MORE is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "e1b84ac7cc77f8355801f4d7fd6d@montreal-independent-music": {
       "source": "wherehouse",
@@ -2521,7 +2560,7 @@
       "url": "https://app.discotech.me/events/38322211-ced-ullberg-b2b-lizzi-roomservice-at-stereo-bar",
       "description": "Other · Ced Ullberg B2B Lizzi | Roomservice is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "c02af887d9814e07e1132d3dfb15@montreal-independent-music": {
       "source": "wherehouse",
@@ -2534,7 +2573,7 @@
       "url": "https://sat.qc.ca/en/events/club-sat-gaba-collective-2026",
       "description": "Other · Montreal collective GABA returns to SAT on December 4 for the AM: SERIES finale. For the occasion, Club SAT invites them to take over for an extended edition from 10 PM to 4 AM. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "104c28861a08237b37f57c6a3f40@montreal-independent-music": {
       "source": "wherehouse",
@@ -2547,7 +2586,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-04-loukeman",
       "description": "House · loukeman DYLTWOSIX IAN MILLS BRAT STAR (DJ SET) · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "528b37e48e7abb6e3530518b5d2e@montreal-independent-music": {
       "source": "wherehouse",
@@ -2560,7 +2599,7 @@
       "url": "https://app.discotech.me/events/38317864-class-of-095-dj-cinema-quartier-latin-hey-albert-halo-ape-at-bar-datcha",
       "description": "Latin · Buy tickets, bottle service & guest list for CLASS OF 095 - DJ Cinéma Quartier Latin, HEY: ALBERT, HALO, .ape at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "de943e79982bcba2f6e356dbcf52@montreal-independent-music": {
       "source": "wherehouse",
@@ -2573,7 +2612,7 @@
       "url": "https://app.discotech.me/events/38320564-feriasxstereoxturbo-at-stereo",
       "description": "Other · FERIASxSTEREOxTURBO THIS IS A SPECIAL EVENT WITH STEREO X FERIAS X TURBO. BOTH STEREO & STEREOBAR WILL BE OPEN FOR 24H TICKETS ARE VALID FOR BOTH STEREO & STEREOBAR THERE WILL BE GENERAL ACCESS TICKETS FOR ALL 24H AND THERE WILL BE TIMED TICKETS FOR AFTER... · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "215dae30865f3942121d0b235dd4@montreal-independent-music": {
       "source": "wherehouse",
@@ -2586,7 +2625,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-05-riot-ten",
       "description": "Dubstep, Bass · RIOT TEN INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "0e1d4637ebae523e45c8e916dde1@montreal-independent-music": {
       "source": "wherehouse",
@@ -2599,7 +2638,7 @@
       "url": "https://sat.qc.ca/en/events/hema-quebec-blood-drive-at-the-sat",
       "description": "Other · On Monday, December 7, the SAT will host Héma-Québec’s blood drive from 1 to 7 pm · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "253e7ee015a51c2943de60879925@montreal-independent-music": {
       "source": "wherehouse",
@@ -2612,7 +2651,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Techno · Down2Techno: Outrage takeover is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "fdb1165c0c1fc5a08b79e1dd0771@montreal-independent-music": {
       "source": "wherehouse",
@@ -2625,7 +2664,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Bass · Jingle Bass is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "d556332e49d5bc5af4b56517b50e@montreal-independent-music": {
       "source": "wherehouse",
@@ -2638,7 +2677,7 @@
       "url": "https://app.discotech.me/events/38322212-tommy-phillips-cam-stockman-at-stereo-bar",
       "description": "Other · Tommy Phillips | Cam Stockman is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "ee8de36bd98a07c853aaef70367c@montreal-independent-music": {
       "source": "wherehouse",
@@ -2651,7 +2690,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-11-mesto",
       "description": "House · MESTO INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "65f0751b06e8b3b237b006350c40@montreal-independent-music": {
       "source": "wherehouse",
@@ -2664,7 +2703,7 @@
       "url": "https://sat.qc.ca/en/events/grown-leuguelionne-en-grand-2026",
       "description": "Other · On December 12th, the bookstore L’Euguélionne invites you to their benefit gala marking its 10th anniversary! · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "a4cc5330d8bf246453dcab8473f5@montreal-independent-music": {
       "source": "wherehouse",
@@ -2677,7 +2716,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-12-conrad-taylor",
       "description": "Techno, Hard Techno · conrad taylor INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "656562058f64df2820aaf410fa72@montreal-independent-music": {
       "source": "wherehouse",
@@ -2690,7 +2729,7 @@
       "url": "https://app.discotech.me/events/38322213-invt-all-night-at-stereo-bar",
       "description": "Bass · Invt [All Night] is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "20a0c6090c0cf750a38aeeb78917@montreal-independent-music": {
       "source": "wherehouse",
@@ -2703,7 +2742,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Techno · Down2Techno`: The Last Drop Takeover is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "1003c39f09cd3edef4d089d6f77a@montreal-independent-music": {
       "source": "wherehouse",
@@ -2716,7 +2755,7 @@
       "url": "https://app.discotech.me/events/38322214-kntc-5-year-maxime-db-dimitry-salvo-at-stereo-bar",
       "description": "Other · Kntc 5 Year : Maxime Db | Dimitry | Salvo is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "eb5ab9eb70bd4f6b8f18b3c5d500@montreal-independent-music": {
       "source": "wherehouse",
@@ -2729,7 +2768,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-18-pilgrim-age",
       "description": "Other · pilgrim_age INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "5bd1b7140b026c296a80ddfeb620@montreal-independent-music": {
       "source": "wherehouse",
@@ -2742,7 +2781,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Other · Road to Northern Invasion 2027 – Mtl is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "fa83b95f0baa250225a9d455a63d@montreal-independent-music": {
       "source": "wherehouse",
@@ -2755,7 +2794,7 @@
       "url": "https://sat.qc.ca/en/events/hear-2-move",
       "description": "Bass · With support: Ladji Mouflet · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "3200fcc209643ffaf38f270893f7@montreal-independent-music": {
       "source": "wherehouse",
@@ -2768,7 +2807,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Other · Nightmare Before Noël 2026 w/ KRACAA is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "6978320b9f99a4071410078de60a@montreal-independent-music": {
       "source": "wherehouse",
@@ -2781,7 +2820,7 @@
       "url": "https://sat.qc.ca/en/events/afrotonik-dance-party-12-2026",
       "description": "Afrobeat · AFROTONIK FAM! Our last dance party of the year is just around the corner, and we’re ending it the right way: by celebrating African excellence with the second edition of DETTY DECEMBER. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "d5d18e58aa3a6c15df9abcc7f0c9@montreal-independent-music": {
       "source": "wherehouse",
@@ -2794,7 +2833,7 @@
       "url": "https://app.discotech.me/events/38322216-ugly-sweater-xmas-party-manu-makesyou-manuel-falardeau-latour-at-stereo-bar",
       "description": "House · Ugly Sweater Xmas Party : Manu Makesyou | Manuel Falardeau | Latour is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "6c35d215d5f59cda1407577d0265@montreal-independent-music": {
       "source": "wherehouse",
@@ -2807,7 +2846,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Bass · PLUR: BassXmas is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "740e3b9a98ebefcaaad626f47e87@montreal-independent-music": {
       "source": "wherehouse",
@@ -2820,7 +2859,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-31-discorinho-extravaganza-nouvel-an",
       "description": "Other · Discorinho Extravaganza (Nouvel An) INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "d02b2aa43a2fde09b6d0dc04d578@montreal-independent-music": {
       "source": "wherehouse",
@@ -2833,7 +2872,7 @@
       "url": "https://www.rave.ca/en/event/57612/",
       "description": "Other · Nouvel An - NYE - Magda, Akufen, Nathan Burns, Artphorm B2b Dimitry is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "b1f233700f5532dea19e27785923@montreal-independent-music": {
       "source": "wherehouse",
@@ -2846,7 +2885,7 @@
       "url": "https://app.discotech.me/events/38322720-reso-nonstop-nye-tali-rose-duza-back5pin-colmee-b2b-durocher-at-bar-datcha",
       "description": "Hip-Hop · Buy tickets, bottle service & guest list for RESO NONSTOP NYE: Tali Rose, Duza, Back5pin, Colmee b2b DUROCHER at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "c08541867dcfe5096f9617b9f9ad@montreal-independent-music": {
       "source": "wherehouse",
@@ -2859,7 +2898,7 @@
       "url": "https://sat.qc.ca/en/events/sat-nye-2026",
       "description": "House, Techno, Bass · Let’s start 2027 BIG. On New Year’s Eve, house, techno and bass music take over two floors at SAT from 10 PM to 6 AM. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "50d626d678fdb7ea3e2b2fb5a50f@montreal-independent-music": {
       "source": "wherehouse",
@@ -2872,7 +2911,7 @@
       "url": "https://app.discotech.me/events/38323154-vision-29hours-non-stop-at-stereo-bar",
       "description": "Other · VISION : 29HOURS NON STOP PHASE 1 ET 2 | ADMISSION POUR LES 29H NON STOP 8AM ADMISSION | ENTRY | ADMISSION SEULEMENT APRES 8 AM - 1 JAN 4PM ADMISSION | ENTRY | ADMISSION SEULEMENT APRES 4PM - 1 JAN · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "9470306e6ddeba82c0cf4b130734@montreal-independent-music": {
       "source": "wherehouse",
@@ -2885,7 +2924,7 @@
       "url": "https://www.rave.ca/en/event/57537/",
       "description": "Melodic House, Techno · NYE: John Digweed - Simply City at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "1ec4a6c5a63d6f2d9217e748fb0a@montreal-independent-music": {
       "source": "wherehouse",
@@ -2898,7 +2937,7 @@
       "url": "https://www.rave.ca/en/event/57538/",
       "description": "Tech House, House · Day 1: Chus & Ceballos (All Night Long) at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ] Music: Room 1: Chus (Spain, Madrid). · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "2f36b0c3a38275ef363993248640@montreal-independent-music": {
       "source": "wherehouse",
@@ -2911,7 +2950,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-x-chez-kito-kat-records-winter-2027",
       "description": "Techno, Ambient · We’re kicking off the Dômesicle season with a bang as Montreal label Chez.Kito.Kat Records joins us to celebrate its 20th anniversary. The night builds in intensity, from ambient to techno amid 360° projections. Let’s g... · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "f77cfda8ff99b05210aee604b3b2@montreal-independent-music": {
       "source": "wherehouse",
@@ -2924,7 +2963,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-x-homegrown-harvest-winter-2027",
       "description": "House, Techno, Bass · We’re teaming up with Montreal’s Homegrown Harvest for a Dômesicle night spanning house, techno and bass music, with Ciel and Lia Plutonic, one of the collective’s resident DJs. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "71f1190d3dc98015df488ffe803e@montreal-independent-music": {
       "source": "wherehouse",
@@ -2937,7 +2976,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-x-format-x-octov-winter-2027",
       "description": "Techno · The dome goes full TECHNO with Measure Divide, KORVN and Esther Côté. A night co-signed by Format and OCTOV where you can lose yourself in hypnotic, industrial rhythms on the dancefloor. · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "a7903632d05392b68b622237e9ad@montreal-independent-music": {
       "source": "wherehouse",
@@ -2950,7 +2989,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2027-01-23-zorzas-internet-niche-fame-tour",
       "description": "Other · ZORZA's ''internet niche fame Tour'' INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "98c4378e07315eb31ac4de65ca55@montreal-independent-music": {
       "source": "wherehouse",
@@ -2963,7 +3002,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2027-01-25-katzpascale",
       "description": "Jazz · KatzPascale ridgeclub (TOUS ÂGES) · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "42b14dc0d243957b8c797c68b1fc@montreal-independent-music": {
       "source": "wherehouse",
@@ -2976,7 +3015,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2027-01-26-clarion",
       "description": "Other · Clarion No Waves (TOUS ÂGES) · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "cf399e998a7580f39ec87d967c68@montreal-independent-music": {
       "source": "wherehouse",
@@ -2989,7 +3028,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2027-01-29-dj-swisha",
       "description": "Footwork, Bass · DJ Swisha INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CONFIRMED",
-      "missing_runs": 2
+      "missing_runs": 3
     },
     "bcdf2978573d84b94cad16e314f1@montreal-independent-music": {
       "source": "has-things",
@@ -3002,7 +3041,7 @@
       "url": "https://www.venuepilot.co/en/events/182719/orders/new",
       "description": "Data: Has Things (hasthings.com), ODbL 1.0",
       "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 4
     },
     "309bd5929fa1e58549a6919abc56@montreal-independent-music": {
       "source": "wherehouse",
@@ -3015,7 +3054,7 @@
       "url": "https://app.discotech.me/events/38324839-nonstop-piano-bisengo-san-farafina-and-pierre-kwenders-dez-at-bar-datcha",
       "description": "World, Afrobeat · Buy tickets, bottle service & guest list for NONSTOP Piano Bisengo: San Farafina & Pierre Kwenders, Dez at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 6
+      "missing_runs": 7
     },
     "617d508cb9c99801954bb93e5bd0@montreal-independent-music": {
       "source": "wherehouse",
@@ -3028,7 +3067,7 @@
       "url": "https://www.rave.ca/en/event/57535/",
       "description": "Other · Resist: Abel (All Night Long) at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 6
+      "missing_runs": 7
     },
     "0d667d4b841fc93376b84550d6c8@montreal-independent-music": {
       "source": "wherehouse",
@@ -3041,7 +3080,7 @@
       "url": "https://www.rave.ca/en/event/57545/",
       "description": "Techno · Ostrich (All Night Long) at Stereo Bar , 858 Sainte-Catherine Est 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 6
+      "missing_runs": 7
     },
     "5a4fcbfb90bb795fc7c3c2605017@montreal-independent-music": {
       "source": "wherehouse",
@@ -3054,7 +3093,7 @@
       "url": "https://www.rave.ca/en/event/57609/",
       "description": "House · Satoshi Tomiie (Extended Set), Lara Bee is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 6
+      "missing_runs": 7
     },
     "0f06554a7ce1b843581ab13e3971@montreal-independent-music": {
       "source": "wherehouse",
@@ -3067,7 +3106,7 @@
       "url": "https://www.rave.ca/en/event/57536/",
       "description": "Other · Stereo X Analog Volts: Anthea - Oshana - Taimur at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 6
+      "missing_runs": 7
     },
     "184867aff4c1455be3708bc3fb7e@montreal-independent-music": {
       "source": "wherehouse",
@@ -3080,7 +3119,7 @@
       "url": "https://www.newspeakmtl.com/evenements/2026-12-16-lynnic-itsarius",
       "description": "Other · Lynnic & ItsArius INVITÉ(E)S · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "48c380738990d3bd70f6161fa9d0@montreal-independent-music": {
       "source": "wherehouse",
@@ -3093,7 +3132,7 @@
       "url": "https://www.rave.ca/en/event/57605/",
       "description": "Other · Inedit By Underpulse is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "17b9825810dd99773a64d1de9fce@montreal-independent-music": {
       "source": "wherehouse",
@@ -3106,7 +3145,7 @@
       "url": "https://www.rave.ca/en/event/57607/",
       "description": "Other · Sammy Dee, Ohm Hourani is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "3577325851cc398f9027d4538cef@montreal-independent-music": {
       "source": "wherehouse",
@@ -3119,7 +3158,7 @@
       "url": "https://app.discotech.me/events/38326968-cheap-thrill-security-wing-claireyy-casakobrae-svet-esile-at-bar-datcha",
       "description": "Other · GIRLS GIRLS GIRLS ALL NITE LONG · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "558f54f0480e0eca9107e460a653@montreal-independent-music": {
       "source": "wherehouse",
@@ -3132,7 +3171,7 @@
       "url": "https://www.rave.ca/en/event/57534/",
       "description": "House · Hicky & Kalo (All Night Long) at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "c5647b9f54c23f4a7f3267cedf60@montreal-independent-music": {
       "source": "wherehouse",
@@ -3145,7 +3184,7 @@
       "url": "https://app.discotech.me/events/38322215-ageless-benny-revah-at-stereo-bar",
       "description": "Other · Ageless | Benny Revah is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "22d81f53aba23d1298c10cc36576@montreal-independent-music": {
       "source": "wherehouse",
@@ -3158,7 +3197,7 @@
       "url": "https://www.rave.ca/en/event/57608/",
       "description": "Other · Cirque Cosmic, Badgalquirit, Donotstealmyname is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 8
+      "missing_runs": 9
     },
     "6701bf16514c56fb759c20327c6c@montreal-independent-music": {
       "source": "wherehouse",
@@ -3171,7 +3210,7 @@
       "url": "https://www.rave.ca/en/event/57586/",
       "description": "Other · RTR - Rooftop Records is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "905c9577d2ab180d68eb29531aca@montreal-independent-music": {
       "source": "wherehouse",
@@ -3184,7 +3223,7 @@
       "url": "https://app.discotech.me/events/38317863-deep-step-ukn-owned-michael-v23-fanella-mlle-cee-at-bar-datcha",
       "description": "Deep House, House, Afrobeat · South African deep house and amapiano, beyond the usual selections. Live edits, unreleased tracks and a taste of what's next. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "1ab01d14eb346227ac6dc9e8e114@montreal-independent-music": {
       "source": "wherehouse",
@@ -3197,7 +3236,7 @@
       "url": "https://www.rave.ca/en/event/57529/",
       "description": "Other · Slapped is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "ae3f800663c148a3598621a4c2de@montreal-independent-music": {
       "source": "wherehouse",
@@ -3210,7 +3249,7 @@
       "url": "https://www.rave.ca/en/event/57531/",
       "description": "Techno, Hard Techno · Euphoria Sessions: Elli Acula - Altinbas (Live) - No Police - Sarah Kay at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "915a2bbdfc53135b0af6df02b092@montreal-independent-music": {
       "source": "wherehouse",
@@ -3223,7 +3262,7 @@
       "url": "https://www.rave.ca/en/event/57444/",
       "description": "Other · Bleeder: Hell On Earth at Le Red Room. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "551a2263fb7b5814e96bb92c265d@montreal-independent-music": {
       "source": "wherehouse",
@@ -3236,7 +3275,7 @@
       "url": "https://www.rave.ca/en/event/57569/",
       "description": "Other · Sans Soleil With Lia Plutonic & JP Groove at Sans Soleil , 1002 Rue Saint-Urbain. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "feeae678d22f15eccb87155b97e2@montreal-independent-music": {
       "source": "wherehouse",
@@ -3249,7 +3288,7 @@
       "url": "https://app.discotech.me/events/38317865-mrktbeatz-dtq3000-datchatonightqueen-and-gwinestefani-at-bar-datcha",
       "description": "Other · Buy tickets, bottle service & guest list for Mrktbeatz, dtq3000 (datchatonightqueen) & Gwinestefani at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "fca54b7723f901662bc43d4169b3@montreal-independent-music": {
       "source": "wherehouse",
@@ -3262,7 +3301,7 @@
       "url": "https://app.discotech.me/events/38317866-datcha-nonstop-x3butterfly-fieldnote-karuna-at-bar-datcha",
       "description": "Other · Buy tickets, bottle service & guest list for Datcha Nonstop: x3butterfly, Fieldnote, Karuna at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "43bf7c4eb997ff6c7759701edc5b@montreal-independent-music": {
       "source": "wherehouse",
@@ -3275,7 +3314,7 @@
       "url": "https://www.rave.ca/en/event/57532/",
       "description": "House · Honey Dijon - Lost Heroes at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "fe6d189b359060117d55b0676345@montreal-independent-music": {
       "source": "wherehouse",
@@ -3288,7 +3327,7 @@
       "url": "https://www.rave.ca/en/event/57071/",
       "description": "Techno · Arder: Markus Suckut at NWHR , 1055 St Laurent Blvd. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "17b9ed4896e3efd08872dc35f173@montreal-independent-music": {
       "source": "wherehouse",
@@ -3301,7 +3340,7 @@
       "url": "https://www.rave.ca/en/event/57479/",
       "description": "House, Deep House · Joe Claussell, Jojoflores is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "60a1b0c35797d2e41a0e4c4f168b@montreal-independent-music": {
       "source": "wherehouse",
@@ -3314,7 +3353,7 @@
       "url": "https://leredroom.com/evenements/",
       "description": "Other · Midnight Mass is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "0e440342366b66baab83b80b2dc6@montreal-independent-music": {
       "source": "wherehouse",
@@ -3327,7 +3366,7 @@
       "url": "https://app.discotech.me/events/38317867-nonstop-midnite-club-presents-jordan-gardner-999adj-groceries-at-bar-datcha",
       "description": "Techno, Jungle, Breaks · For December's installment of his Midnite Club series, Jordan Gardner taps into his hometown to invite Toronto's 999ADJ. 999ADJ is an artist, DJ, archivist, and curator exploring Black music histories through sound and storytelling. In addition to touring, t... · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "488dcf4a1bbcd4d7466ad12d082a@montreal-independent-music": {
       "source": "wherehouse",
@@ -3340,7 +3379,7 @@
       "url": "https://www.rave.ca/en/event/57533/",
       "description": "Afro House · Ahmed Spins - Tali Rose at Stereo , 858 Sainte-Catherine St E 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 9
+      "missing_runs": 10
     },
     "36d0aaf27f71e06dde035dc10871@montreal-independent-music": {
       "source": "wherehouse",
@@ -3353,7 +3392,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 13
+      "missing_runs": 14
     },
     "8408a99e6296b9ff63b3abcc919e@montreal-independent-music": {
       "source": "wherehouse",
@@ -3366,7 +3405,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 13
+      "missing_runs": 14
     },
     "0065aabd84d011a5123510024ab8@montreal-independent-music": {
       "source": "wherehouse",
@@ -3379,7 +3418,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 13
+      "missing_runs": 14
     },
     "4a896d172ba82f53bdb8facbfae4@montreal-independent-music": {
       "source": "boomboom",
@@ -3392,7 +3431,7 @@
       "url": "https://boomboom.today/events/2484",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 23
+      "missing_runs": 24
     },
     "a5bbcae8c2bbf4c9875d2a25304d@montreal-independent-music": {
       "source": "wherehouse",
@@ -3405,7 +3444,7 @@
       "url": "https://www.universe.com/events/what-so-not-tickets-W6MCV0?ref=ticketmaster",
       "description": "Bass · What So Not at Newspeak on 2026-12-31. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     }
   }
 }
