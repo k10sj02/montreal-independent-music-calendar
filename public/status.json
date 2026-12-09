@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-08T13:35:10.866058-05:00",
-  "count": 257,
-  "cancelled": 26,
+  "generated": "2026-12-09T06:31:23.752301-05:00",
+  "count": 230,
+  "cancelled": 52,
   "sources": {
-    "venues-and-festivals": 59,
+    "venues-and-festivals": 55,
     "ckut": 0,
-    "quai-des-brumes": 9,
-    "electronic-and-raves": 99,
+    "quai-des-brumes": 8,
+    "electronic-and-raves": 98,
     "underground-venues": 86
   },
   "errors": {}
