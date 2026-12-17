@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T16:07:22.573218-05:00",
-  "count": 203,
-  "cancelled": 31,
+  "generated": "2026-12-17T00:57:15.868328-05:00",
+  "count": 204,
+  "cancelled": 29,
   "sources": {
-    "venues-and-festivals": 62,
+    "venues-and-festivals": 63,
     "ckut": 0,
     "quai-des-brumes": 2,
-    "underground-venues": 68
+    "underground-venues": 66
   },
   "errors": {
     "electronic-and-raves": "No current electronic events found"
