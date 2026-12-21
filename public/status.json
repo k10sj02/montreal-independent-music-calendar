@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-20T16:39:37.872558-05:00",
-  "count": 150,
-  "cancelled": 36,
+  "generated": "2026-12-21T00:45:43.154020-05:00",
+  "count": 135,
+  "cancelled": 25,
   "sources": {
-    "venues-and-festivals": 52,
+    "venues-and-festivals": 50,
+    "ckut": 0,
     "quai-des-brumes": 2,
-    "underground-venues": 52
+    "underground-venues": 50
   },
   "errors": {
-    "ckut": "Server error '502 Bad Gateway' for url 'https://ckut.ca/events/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
     "electronic-and-raves": "No current electronic events found"
   }
 }
