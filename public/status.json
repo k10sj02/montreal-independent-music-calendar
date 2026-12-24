@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T18:01:29.489963-05:00",
+  "generated": "2026-12-24T01:12:22.812058-05:00",
   "count": 128,
-  "cancelled": 27,
+  "cancelled": 25,
   "sources": {
-    "venues-and-festivals": 51,
+    "venues-and-festivals": 50,
     "ckut": 0,
     "quai-des-brumes": 2,
     "underground-venues": 49
