@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:54:46.623218-05:00",
+  "updated": "2026-12-25T17:58:51.857388-05:00",
   "events": {
     "ec418e6a8612918d4d68f93faf59@montreal-independent-music": {
       "source": "has-things",
@@ -690,6 +690,32 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "6c35d215d5f59cda1407577d0265@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "5bc13fa5-b6ea-43b3-b005-df6a5d3ee7af",
+      "title": "PLUR: BassXmas",
+      "start": "2026-12-26T21:00:00-05:00",
+      "end": "2026-12-27T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://leredroom.com/evenements/",
+      "description": "Bass · PLUR: BassXmas is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "105afdf6a82b167bad46f2357204@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "c0efebbc-e999-463f-a211-65aeafa59008",
+      "title": "Berlin Techno: Boxing Day 2026",
+      "start": "2026-12-26T22:00:00-05:00",
+      "end": "2026-12-27T03:00:00-05:00",
+      "venue": "Cabaret Berlin",
+      "address": "1982 Rue Sainte-Catherine E, Montreal, QC H2K 2H8",
+      "url": "https://www.eventbrite.ca/e/berlin-techno-boxing-day-2026-tickets-2005344743109",
+      "description": "Techno · Techno meets fetish at Cabaret Berlin, with EX030 visiting from Berlin. The dress code is all black or fetish wear, and photos are not allowed. Adults 18 and over. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "0d667d4b841fc93376b84550d6c8@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "eb1f6520-a3db-4958-b900-555838baa2de",
@@ -700,19 +726,6 @@
       "address": "856 Rue Sainte-Catherine E, Montreal, QC",
       "url": "https://www.rave.ca/en/event/57545/",
       "description": "Techno · Ostrich (All Night Long) at Stereo Bar , 858 Sainte-Catherine Est 514-658-2646 [ www.stereonightclub.net ]. · Discovered via Wherehouse",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6c35d215d5f59cda1407577d0265@montreal-independent-music": {
-      "source": "wherehouse",
-      "source_id": "5bc13fa5-b6ea-43b3-b005-df6a5d3ee7af",
-      "title": "PLUR: BassXmas",
-      "start": "2026-12-26T22:00:00-05:00",
-      "end": null,
-      "venue": "Le Red Room",
-      "address": "2037 Rue Saint-Denis, Montreal, QC",
-      "url": "https://leredroom.com/evenements/",
-      "description": "Bass · PLUR: BassXmas is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -751,7 +764,7 @@
       "venue": "Salon Daomé",
       "address": "4465 Boulevard Saint-Laurent, Montreal, QC",
       "url": "https://www.rave.ca/en/event/57610/",
-      "description": "Other · Dahomey T-Dance - Don Barbarino, Uzi, Pattes De Velour is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
+      "description": "House · Dahomey T-Dance - Don Barbarino, Uzi, Pattes De Velour is a music event at Salon Daomé. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -855,7 +868,7 @@
       "venue": "Le Red Room",
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://www.rave.ca/en/event/57659/",
-      "description": "Other · Down2techno: Every Wednesday at Le Red Room. · Discovered via Wherehouse",
+      "description": "Techno · Down2techno: Every Wednesday at Le Red Room. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -890,11 +903,11 @@
       "source_id": "f3495131-5bba-4cb7-ba24-fcc6b75a987e",
       "title": "NYE 2027",
       "start": "2026-12-31T22:00:00-05:00",
-      "end": null,
+      "end": "2027-01-01T03:00:00-05:00",
       "venue": "Le Red Room",
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://leredroom.com/evenements/",
-      "description": "Other · NYE 2027 is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
+      "description": "House, Techno · NYE 2027 is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -924,6 +937,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "cc3b5c00d0a8513ef5f3a9773694@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "f71476a3-a206-44cf-a1a8-b9f0894fb300",
+      "title": "FLUSH NYE 2027",
+      "start": "2027-01-01T01:00:00-05:00",
+      "end": "2027-01-01T10:00:00-05:00",
+      "venue": "SECRET LOCATION",
+      "address": "SECRET LOCATION",
+      "url": "https://www.rave.ca/en/event/58956/",
+      "description": "Other · An after-hours party from 1 to 10 a.m. with two dance floors, a quiet third room and a performance by Gerda Munsinger. The flyer keeps the address secret and sends guests to lowkey.giving. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "9470306e6ddeba82c0cf4b130734@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "03c08c4b-6aeb-4040-bd26-9176308d1022",
@@ -942,7 +968,7 @@
       "source_id": "4158b0e9-3608-4cce-8b79-b12398ce9cd2",
       "title": "Re:start",
       "start": "2027-01-01T22:00:00-05:00",
-      "end": null,
+      "end": "2027-01-02T02:45:00-05:00",
       "venue": "Le Red Room",
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://leredroom.com/evenements/",
@@ -963,12 +989,25 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "1a7c5d6d319b22feabe01f80375e@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "c4a9e75a-6807-4b6f-994b-76b67977135b",
+      "title": "Chus & Ceballos: Stereobar Closing Night",
+      "start": "2027-01-02T22:00:00-05:00",
+      "end": "2027-01-03T05:00:00-05:00",
+      "venue": "Stereobar",
+      "address": "856 Rue Sainte-Catherine E, Montreal, QC",
+      "url": "https://www.instagram.com/p/DhOikjOhRTU/",
+      "description": "Tech House, House · The last night at Stereobar before it closes for a few months of renovations, open until 5 a.m. Joubin warms up. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "89949e5c200c6203b9e10246bed2@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "511fd029-5bd2-44ca-b48c-c310ad7b6312",
       "title": "Psychazm & Whyper",
       "start": "2027-01-02T22:00:00-05:00",
-      "end": null,
+      "end": "2027-01-03T03:00:00-05:00",
       "venue": "Le Red Room",
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://leredroom.com/evenements/",
@@ -1054,6 +1093,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "32caabe162dcb1d5421c558394e3@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "abc6111d-8954-458d-8f75-490250ada6e9",
+      "title": "Mark Farina, Max Hebert",
+      "start": "2027-01-09T22:30:00-05:00",
+      "end": "2027-01-10T05:00:00-05:00",
+      "venue": "Salon Daomé",
+      "address": "4465 Boulevard Saint-Laurent, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/58980/",
+      "description": "Other · Mark Farina, Max Hebert at Salon Daomé. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "f77cfda8ff99b05210aee604b3b2@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "fe599352-b188-4ec6-8e44-5b33f61f3073",
@@ -1077,6 +1129,19 @@
       "address": "1201 Boulevard Saint-Laurent, Montreal, QC",
       "url": "https://sat.qc.ca/en/events/club-sat-x-bijou-moopie-2027",
       "description": "House, Techno · Club SAT teams up with Montreal queer collective Bijou to explore the unexpected corners of club and dance music. Behind the decks : Australian DJ Moopie and a b2b set from Bijou co-founders Lis Dalton and Sako. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "0473c8218910981e4893e86a43eb@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "3b742dea-0271-4d78-9ce0-f592c72a887b",
+      "title": "NØR Experience Montréal",
+      "start": "2027-01-22T22:00:00-05:00",
+      "end": "2027-01-23T03:00:00-05:00",
+      "venue": "Cabaret Berlin",
+      "address": "1982 Rue Sainte-Catherine E, Montreal, QC H2K 2H8",
+      "url": "https://lepointdevente.com/billets/nor001",
+      "description": "Other · NØR 001 - ÉDITION FONDATEURS Montréal accueille une nouvelle expérience électronique LGBTQ+. Une nuit où la musique, le désir et la liberté se rencontrent. Une atmosphère immersive, des rythmes Circuit puissants et une esthétique inspirée de la culture underg... · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1132,6 +1197,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "742bfe266c95dc9112e9989dd23d@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "e0b1f673-ff6d-4d3f-ae89-38b032f995b8",
+      "title": "Ascension",
+      "start": "2027-01-28T22:00:00-05:00",
+      "end": null,
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://leredroom.com/evenements/",
+      "description": "Other · Ascension is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "53aa4896c7111fa47bcadbc79eca@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "b764c5e4-4254-49cd-b8cf-885e7887050d",
@@ -1184,6 +1262,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "4dd8a2304326e34f7c7a9acef7ef@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "8c7dcd1a-aa5f-4818-b958-6b91235624e7",
+      "title": "Groove Club",
+      "start": "2027-02-04T22:00:00-05:00",
+      "end": null,
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://leredroom.com/evenements/",
+      "description": "Other · Groove Club is a music event at Le Red Room. Check the official event page for full details. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "226b8c1bf1b0e292f123d3732209@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "2d9a3ea5-f074-4fd2-8f92-bbe9f46493e6",
@@ -1223,6 +1314,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "3b60b059a0217c54f855d7e592f2@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "74b8ebe0-06c4-4466-b6e9-a89338971391",
+      "title": "Northern Invasion 2027 Thursday Day-Party w/ SHRQ",
+      "start": "2027-02-11T15:00:00-05:00",
+      "end": "2027-02-11T20:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://lepointdevente.com/billets/asq270211001",
+      "description": "Dubstep, Bass · Put on by Alpha Squadron, who play dubstep and bass music. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "b17bd69b06737b34a4befdbd062a@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "5f099aff-cadb-428a-8662-9fce1cb291cd",
@@ -1236,6 +1340,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "00f98a132b5a3effd303bc6adc69@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "3b77fbda-c6e0-4b1a-9d20-7f10bc8c1d33",
+      "title": "Northern Invasion 2027 Friday Day-Party w/ BLVCKHOUND",
+      "start": "2027-02-12T13:00:00-05:00",
+      "end": "2027-02-12T18:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://lepointdevente.com/billets/asq270212001",
+      "description": "Dubstep, Bass · Put on by Alpha Squadron, who play dubstep and bass music. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "eb2de052fdafa26b90defcffa3ed@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "dc80a49e-4c0e-4d72-9735-4725d211f09e",
@@ -1246,6 +1363,19 @@
       "address": "1201 Boulevard Saint-Laurent, Montreal, QC",
       "url": "https://sat.qc.ca/en/events/all-night-dj-hell-2027",
       "description": "Electro · An All Night diving into the roots of electroclash and paying tribute to its pioneers, with DJ Hell, an iconic figure of the international electronic scene, Montreal’s electro legend DJ Mini, and Sierra. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6d4f23a424af42251ed6f3b8eefd@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "65f0467c-9f7e-46b1-a570-1bc254b4174e",
+      "title": "Northern Invasion 2027 Saturday Day-Party w/ YUNIT.",
+      "start": "2027-02-13T13:00:00-05:00",
+      "end": "2027-02-13T18:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://lepointdevente.com/billets/asq270213001",
+      "description": "Dubstep, Bass · Put on by Alpha Squadron, who play dubstep and bass music. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1272,6 +1402,19 @@
       "address": "1201 Boulevard Saint-Laurent, Montreal, QC",
       "url": "https://sat.qc.ca/en/events/domesicle-x-ferias-winter-2027",
       "description": "House · The Ferias crew takes over the dome with Alina b2b Guthrie behind the decks. Expect house and plenty of groove as we celebrate Montreal’s club culture on the dancefloor! · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2d902b83492f51f4930f32b68f2e@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "49f7f83f-d79c-49e0-907b-34050b2ee18d",
+      "title": "Techno Seasons: Winter 2027",
+      "start": "2027-02-19T22:00:00-05:00",
+      "end": "2027-02-20T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/58959/",
+      "description": "Techno · Techno Seasons: Winter 2027 at Le Red Room. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1312,7 +1455,7 @@
       "url": "https://sat.qc.ca/en/events/klangkarussell-2027",
       "description": "Melodic House, Deep House · MODO-LIVE presents: Klangkarussell Live - Americas 2027 Tour · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 18
+      "missing_runs": 19
     },
     "89ff5ae9c7ed05db319ceda34c50@montreal-independent-music": {
       "source": "boomboom",
@@ -1325,7 +1468,7 @@
       "url": "https://boomboom.today/events/2565",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "6cc2dea4ecfb65389d02f6b1a52f@montreal-independent-music": {
       "source": "boomboom",
@@ -1338,7 +1481,7 @@
       "url": "https://boomboom.today/events/2577",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "c17b3c7d2ff7a9038a9658623094@montreal-independent-music": {
       "source": "boomboom",
@@ -1351,7 +1494,7 @@
       "url": "https://boomboom.today/events/2614",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "4c7250452bdb386a13d5154b534b@montreal-independent-music": {
       "source": "boomboom",
@@ -1364,7 +1507,7 @@
       "url": "https://boomboom.today/events/2645",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "5f38aac9318b427e50b9f466e114@montreal-independent-music": {
       "source": "boomboom",
@@ -1377,7 +1520,7 @@
       "url": "https://boomboom.today/events/2589",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "164c7ed303f87ecb2d36b37aacdf@montreal-independent-music": {
       "source": "boomboom",
@@ -1390,7 +1533,7 @@
       "url": "https://boomboom.today/events/2575",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "d9234952f6250597fb39100863df@montreal-independent-music": {
       "source": "boomboom",
@@ -1403,7 +1546,7 @@
       "url": "https://boomboom.today/events/2590",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "2593bb2b512b4c52c5879ed0d65c@montreal-independent-music": {
       "source": "boomboom",
@@ -1416,7 +1559,7 @@
       "url": "https://boomboom.today/events/2576",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "308dda358c7b8cd8262722e63dd8@montreal-independent-music": {
       "source": "boomboom",
@@ -1429,7 +1572,7 @@
       "url": "https://boomboom.today/events/2592",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "9b645a88c617e52966ae7cf84e9b@montreal-independent-music": {
       "source": "boomboom",
@@ -1442,7 +1585,7 @@
       "url": "https://boomboom.today/events/2591",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "15d2c45223aef9d84d286b3fb127@montreal-independent-music": {
       "source": "boomboom",
@@ -1455,7 +1598,7 @@
       "url": "https://boomboom.today/events/2593",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "908178c7055a9af4d9f55f6b70da@montreal-independent-music": {
       "source": "boomboom",
@@ -1468,7 +1611,7 @@
       "url": "https://boomboom.today/events/2599",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "4200d261e7394d5e0051cd865664@montreal-independent-music": {
       "source": "boomboom",
@@ -1481,7 +1624,7 @@
       "url": "https://boomboom.today/events/2771",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "69182047a7c1636ecb7954380b8c@montreal-independent-music": {
       "source": "boomboom",
@@ -1494,7 +1637,7 @@
       "url": "https://boomboom.today/events/2640",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "a6f1d3d1b3e3cf4355216f5fc39a@montreal-independent-music": {
       "source": "boomboom",
@@ -1507,7 +1650,7 @@
       "url": "https://boomboom.today/events/2787",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "8977fd8b71fa080465f42f8dbf8d@montreal-independent-music": {
       "source": "boomboom",
@@ -1520,7 +1663,7 @@
       "url": "https://boomboom.today/events/2622",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "e7cfb64c0bb6bd70e21c697d4bd4@montreal-independent-music": {
       "source": "boomboom",
@@ -1533,7 +1676,7 @@
       "url": "https://boomboom.today/events/2641",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "e82ffd189e5d0e2c6165afeb80e7@montreal-independent-music": {
       "source": "boomboom",
@@ -1546,7 +1689,7 @@
       "url": "https://boomboom.today/events/2647",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "713468fc249de90e3956599795ff@montreal-independent-music": {
       "source": "boomboom",
@@ -1559,7 +1702,7 @@
       "url": "https://boomboom.today/events/2615",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "e59869f38d2b0af0c33c410d958b@montreal-independent-music": {
       "source": "boomboom",
@@ -1572,7 +1715,7 @@
       "url": "https://boomboom.today/events/2616",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 31
+      "missing_runs": 32
     },
     "abe8057e6a0ece3752ce522a6285@montreal-independent-music": {
       "source": "boomboom",
@@ -1585,7 +1728,7 @@
       "url": "https://boomboom.today/events/2717",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 32
+      "missing_runs": 33
     },
     "bcc33f92c161fa20aa36e0af45b7@montreal-independent-music": {
       "source": "boomboom",
@@ -1598,7 +1741,7 @@
       "url": "https://boomboom.today/events/2739",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 32
+      "missing_runs": 33
     },
     "84e4369ede3e8e1fbfbf0c33e234@montreal-independent-music": {
       "source": "boomboom",
@@ -1611,7 +1754,7 @@
       "url": "https://boomboom.today/events/2718",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CONFIRMED",
-      "missing_runs": 32
+      "missing_runs": 33
     },
     "5007ee2d58e1103af5f728448ee3@montreal-independent-music": {
       "source": "boomboom",
@@ -1624,7 +1767,7 @@
       "url": "https://boomboom.today/events/2740",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 33
+      "missing_runs": 34
     },
     "b1f233700f5532dea19e27785923@montreal-independent-music": {
       "source": "wherehouse",
@@ -1637,7 +1780,7 @@
       "url": "https://app.discotech.me/events/38322720-reso-nonstop-nye-tali-rose-duza-back5pin-colmee-b2b-durocher-at-bar-datcha",
       "description": "Hip-Hop · Buy tickets, bottle service & guest list for RESO NONSTOP NYE: Tali Rose, Duza, Back5pin, Colmee b2b DUROCHER at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 33
+      "missing_runs": 34
     },
     "c1fd5eec84a7a7253ba026047b78@montreal-independent-music": {
       "source": "wherehouse",
@@ -1650,7 +1793,7 @@
       "url": "https://app.discotech.me/events/38334493-haiti-independence-day-no-sugar-raylhem-jey-syano-and-more-at-bar-datcha",
       "description": "Other · Buy tickets, bottle service & guest list for Haïti Independence Day: NO SUGAR Raylhem, Jey Syano & More at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 33
+      "missing_runs": 34
     },
     "ce31c520f0ab24b0fc366b893836@montreal-independent-music": {
       "source": "wherehouse",
@@ -1663,7 +1806,7 @@
       "url": "https://app.discotech.me/events/38335706-girls-trip-pretty-privilege-tom-marsi-at-bar-datcha",
       "description": "Bass · Buy tickets, bottle service & guest list for GIRLS TRIP: Pretty Privilege, Tom Marsi at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 33
+      "missing_runs": 34
     },
     "ad959d547a7ff6b31f2c2f368bd3@montreal-independent-music": {
       "source": "wherehouse",
@@ -1676,7 +1819,7 @@
       "url": "https://app.discotech.me/events/38328789-datcha-nonstop-latex-destiny-abel-terre-newfriend-at-bar-datcha",
       "description": "House, Hip-Hop · Buy tickets, bottle service & guest list for Datcha Nonstop: Latex Destiny, Abel, Terre, newfriend at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 34
+      "missing_runs": 35
     },
     "5a232754a132a2a9c39ef57c9fb0@montreal-independent-music": {
       "source": "boomboom",
@@ -1689,7 +1832,7 @@
       "url": "https://boomboom.today/events/2631",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "580f7392f5a15c46be1765ac33cf@montreal-independent-music": {
       "source": "boomboom",
@@ -1702,7 +1845,7 @@
       "url": "https://boomboom.today/events/2617",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "59ba594e992190270b1a12995b94@montreal-independent-music": {
       "source": "boomboom",
@@ -1715,7 +1858,7 @@
       "url": "https://boomboom.today/events/2618",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "bee0c00a9e77ed4c55687f16b1bf@montreal-independent-music": {
       "source": "boomboom",
@@ -1728,7 +1871,7 @@
       "url": "https://boomboom.today/events/2620",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "a7d70dcfc591b677ee8cec1e1b92@montreal-independent-music": {
       "source": "boomboom",
@@ -1741,7 +1884,7 @@
       "url": "https://boomboom.today/events/2621",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "82ae5f6c3f2c2703dfa9e27f4cb2@montreal-independent-music": {
       "source": "boomboom",
@@ -1754,7 +1897,7 @@
       "url": "https://boomboom.today/events/2624",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "e0d17e61b83920c16625e00234a2@montreal-independent-music": {
       "source": "boomboom",
@@ -1767,7 +1910,7 @@
       "url": "https://boomboom.today/events/2646",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "405f3e10c85fd3899a1f06fdacc0@montreal-independent-music": {
       "source": "boomboom",
@@ -1780,7 +1923,7 @@
       "url": "https://boomboom.today/events/2652",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "0a0faf51c6af75a23ec730cb8141@montreal-independent-music": {
       "source": "boomboom",
@@ -1793,7 +1936,7 @@
       "url": "https://boomboom.today/events/2653",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "0a3b7b43242efe4b5665c0251ad3@montreal-independent-music": {
       "source": "boomboom",
@@ -1806,7 +1949,7 @@
       "url": "https://boomboom.today/events/2619",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "89dd0de471305d3f176061933174@montreal-independent-music": {
       "source": "boomboom",
@@ -1819,7 +1962,7 @@
       "url": "https://boomboom.today/events/2654",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "f1c80c57e66fc29d4450ddba5846@montreal-independent-music": {
       "source": "boomboom",
@@ -1832,7 +1975,7 @@
       "url": "https://boomboom.today/events/2632",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "54d751290c934434a20fac83a7f5@montreal-independent-music": {
       "source": "boomboom",
@@ -1845,7 +1988,7 @@
       "url": "https://boomboom.today/events/2633",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "441e85c06c9c05fef2da7b2c7e21@montreal-independent-music": {
       "source": "boomboom",
@@ -1858,7 +2001,7 @@
       "url": "https://boomboom.today/events/1778",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "7104d93c6261c1d142446384f6e0@montreal-independent-music": {
       "source": "boomboom",
@@ -1871,7 +2014,7 @@
       "url": "https://boomboom.today/events/1719",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 38
+      "missing_runs": 39
     },
     "36d0aaf27f71e06dde035dc10871@montreal-independent-music": {
       "source": "wherehouse",
@@ -1884,7 +2027,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 59
+      "missing_runs": 60
     },
     "8408a99e6296b9ff63b3abcc919e@montreal-independent-music": {
       "source": "wherehouse",
@@ -1897,7 +2040,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 59
+      "missing_runs": 60
     },
     "0065aabd84d011a5123510024ab8@montreal-independent-music": {
       "source": "wherehouse",
@@ -1910,7 +2053,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 59
+      "missing_runs": 60
     },
     "a5bbcae8c2bbf4c9875d2a25304d@montreal-independent-music": {
       "source": "wherehouse",
@@ -1923,7 +2066,7 @@
       "url": "https://www.universe.com/events/what-so-not-tickets-W6MCV0?ref=ticketmaster",
       "description": "Bass · What So Not at Newspeak on 2026-12-31. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 71
+      "missing_runs": 72
     }
   }
 }
