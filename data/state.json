@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:29:31.488241-05:00",
+  "updated": "2027-01-02T13:27:37.016828-05:00",
   "events": {
     "c537e231675a4ce09dab386d9687@montreal-independent-music": {
       "source": "has-things",
@@ -937,6 +937,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "2af8b78fc3042140948d10634e7d@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "c8867ae4-e001-4c75-accc-1d635f31da3d",
+      "title": "Down2Techno: Outrage Takeover",
+      "start": "2027-01-06T22:00:00-05:00",
+      "end": "2027-01-07T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/59305/",
+      "description": "Techno · Le Red Room's weekly techno night, every Wednesday from 10 p.m. to 3 a.m. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "7f08db63a6b3124e7854d9db685a@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "1d72e7ae-b92d-4e25-8c06-f6b0ef46bfe9",
@@ -1002,6 +1015,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "4c5a924bff16b461d723bca956ab@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "bf0da69a-4c1c-473b-a39b-144f19413094",
+      "title": "Down2Techno",
+      "start": "2027-01-13T22:00:00-05:00",
+      "end": "2027-01-14T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/59306/",
+      "description": "Techno · Le Red Room's weekly techno night, every Wednesday from 10 p.m. to 3 a.m. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "fcd1593ddde109eb6f8ecdc15579@montreal-independent-music": {
       "source": "wherehouse",
       "source_id": "06de4bc0-fe7e-4c60-bcb5-a42fd5f2162c",
@@ -1012,6 +1038,19 @@
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://www.rave.ca/en/event/59045/",
       "description": "Other · 007 By Project MEDIA at Le Red Room. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "29ab65dfd70fec9a2dbb6fb95e17@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "3f0fa831-c315-4687-ae7f-22824ba4f906",
+      "title": "Techno Crudo",
+      "start": "2027-01-15T20:00:00-05:00",
+      "end": "2027-01-16T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/59304/",
+      "description": "Techno · Techno Crudo At Red Room at Le Red Room. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1051,6 +1090,19 @@
       "address": "1201 Boulevard Saint-Laurent, Montreal, QC",
       "url": "https://sat.qc.ca/en/events/domesicle-x-homegrown-harvest-winter-2027",
       "description": "House, Techno, Bass · We’re teaming up with Montreal’s Homegrown Harvest for a Dômesicle night spanning house, techno and bass music, with Ciel and Lia Plutonic, one of the collective’s resident DJs. · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "123116b82c071764fbbc0a77d9b6@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "7f98ff7b-b210-4fa7-98fe-344d2b184c35",
+      "title": "Down2Techno: NeverMonday Takeover",
+      "start": "2027-01-20T22:00:00-05:00",
+      "end": "2027-01-21T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/59307/",
+      "description": "Techno · Le Red Room's weekly techno night, every Wednesday from 10 p.m. to 3 a.m. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1129,6 +1181,19 @@
       "address": "1403 Rue Sainte-Elisabeth, Montreal, QC",
       "url": "https://www.newspeakmtl.com/evenements/2027-01-26-clarion",
       "description": "Other · Clarion No Waves (TOUS ÂGES) · Discovered via Wherehouse",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f53ad759b1209a1d55b14619dde6@montreal-independent-music": {
+      "source": "wherehouse",
+      "source_id": "5408ef5e-79e1-47d2-8081-a8db812b6076",
+      "title": "Down2Techno",
+      "start": "2027-01-27T22:00:00-05:00",
+      "end": "2027-01-28T03:00:00-05:00",
+      "venue": "Le Red Room",
+      "address": "2037 Rue Saint-Denis, Montreal, QC",
+      "url": "https://www.rave.ca/en/event/59308/",
+      "description": "Techno · Le Red Room's weekly techno night, every Wednesday from 10 p.m. to 3 a.m. · Discovered via Wherehouse",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1454,8 +1519,8 @@
       "address": "2037 Rue Saint-Denis, Montreal, QC",
       "url": "https://leredroom.com/evenements/",
       "description": "Dubstep, Bass · Eventfly starts the year at Le Red Room with an all-local line-up. · Discovered via Wherehouse",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "1ec4a6c5a63d6f2d9217e748fb0a@montreal-independent-music": {
       "source": "wherehouse",
@@ -1467,8 +1532,8 @@
       "address": "858 Rue Sainte-Catherine E, Montreal, QC",
       "url": "https://www.rave.ca/en/event/57538/",
       "description": "Tech House, House · Chus & Ceballos play Stereo all night long. Tickets are sold out; the duo also plays Stereobar the next night. · Discovered via Wherehouse",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "249a3603e597ef26afeea5dc2819@montreal-independent-music": {
       "source": "wherehouse",
@@ -1481,7 +1546,7 @@
       "url": "https://app.discotech.me/events/38344689-chus-and-ceballos-joubin-mova-at-stereo-bar",
       "description": "Tech House, House · Chus & Ceballos | Joubin Mova is a music event at Stereobar. Check the official event page for full details. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 5
+      "missing_runs": 6
     },
     "a19bc6345de669342f7d78306f45@montreal-independent-music": {
       "source": "wherehouse",
@@ -1494,7 +1559,7 @@
       "url": "https://sat.qc.ca/en/events/klangkarussell-2027",
       "description": "Melodic House, Deep House · MODO-LIVE presents: Klangkarussell Live - Americas 2027 Tour · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 36
+      "missing_runs": 37
     },
     "c1fd5eec84a7a7253ba026047b78@montreal-independent-music": {
       "source": "wherehouse",
@@ -1507,7 +1572,7 @@
       "url": "https://app.discotech.me/events/38334493-haiti-independence-day-no-sugar-raylhem-jey-syano-and-more-at-bar-datcha",
       "description": "Other · Buy tickets, bottle service & guest list for Haïti Independence Day: NO SUGAR Raylhem, Jey Syano & More at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 51
+      "missing_runs": 52
     },
     "ce31c520f0ab24b0fc366b893836@montreal-independent-music": {
       "source": "wherehouse",
@@ -1520,7 +1585,7 @@
       "url": "https://app.discotech.me/events/38335706-girls-trip-pretty-privilege-tom-marsi-at-bar-datcha",
       "description": "Bass · Buy tickets, bottle service & guest list for GIRLS TRIP: Pretty Privilege, Tom Marsi at Bar Datcha in Montreal · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 51
+      "missing_runs": 52
     },
     "54d751290c934434a20fac83a7f5@montreal-independent-music": {
       "source": "boomboom",
@@ -1533,7 +1598,7 @@
       "url": "https://boomboom.today/events/2633",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "441e85c06c9c05fef2da7b2c7e21@montreal-independent-music": {
       "source": "boomboom",
@@ -1546,7 +1611,7 @@
       "url": "https://boomboom.today/events/1778",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "7104d93c6261c1d142446384f6e0@montreal-independent-music": {
       "source": "boomboom",
@@ -1559,7 +1624,7 @@
       "url": "https://boomboom.today/events/1719",
       "description": "Electronic / nightlife listing. The event page links to the original ticket source, including Resident Advisor when available.",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     },
     "36d0aaf27f71e06dde035dc10871@montreal-independent-music": {
       "source": "wherehouse",
@@ -1572,7 +1637,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 77
+      "missing_runs": 78
     },
     "8408a99e6296b9ff63b3abcc919e@montreal-independent-music": {
       "source": "wherehouse",
@@ -1585,7 +1650,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 77
+      "missing_runs": 78
     },
     "0065aabd84d011a5123510024ab8@montreal-independent-music": {
       "source": "wherehouse",
@@ -1598,7 +1663,7 @@
       "url": "https://sat.qc.ca/en/events/domesicle-winter-2027",
       "description": "Other · This winter, the dome is where it’s at. From January 9 to March 20, Dômesicle returns to the SAT every Saturday for a series of fully immersive parties. · Discovered via Wherehouse",
       "status": "CANCELLED",
-      "missing_runs": 77
+      "missing_runs": 78
     }
   }
 }
