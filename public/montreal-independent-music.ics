@@ -7,421 +7,10 @@ X-WR-CALNAME:Montréal Independent Music
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Y2K'27 -> NYE LIKE IT'S 1999
-DTSTART;TZID=America/Toronto:20261231T200000
-DTSTAMP:20270101T195523Z
-UID:a6f1d3d1b3e3cf4355216f5fc39a@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2787
-LOCATION:Vino Disco\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2787
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:◊ JOUR DE L’AN AU QUAI ◊
-DTSTART;TZID=America/Toronto:20261231T200000
-DTSTAMP:20270101T195523Z
-UID:be9c7b1518ec511e7b78d0ae6415@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:◊ JOUR DE L'AN AU QUAI DES BRUMES ◊\n◊ Dj ...\nSource: h
- ttps://quaidesbrumes.ca/evenements/%e2%97%8a-jour-de-lan-au-quai-%e2%97%8a
- -2/
-LOCATION:Quai des Brumes\, 4481 rue Saint-Denis\, Montréal\, QC H2J 2L2
-STATUS:CANCELLED
-URL:https://quaidesbrumes.ca/evenements/%e2%97%8a-jour-de-lan-au-quai-%e2%
- 97%8a-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cirque De Boudoir presents: CARNAVALESQUE New Year's Eve 2027
-DTSTART;TZID=America/Toronto:20261231T210000
-DTSTAMP:20270101T195523Z
-UID:e82ffd189e5d0e2c6165afeb80e7@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2647
-LOCATION:Le Red Room\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2647
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DECADES
-DTSTART;TZID=America/Toronto:20261231T210000
-DTSTAMP:20270101T195523Z
-UID:8977fd8b71fa080465f42f8dbf8d@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2622
-LOCATION:Cabaret Berlin\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2622
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Decades: New Year's Eve
-DTSTART;TZID=America/Toronto:20261231T210000
-DTEND;TZID=America/Toronto:20270101T030000
-DTSTAMP:20270101T195523Z
-UID:d88499e75b69fc9528b731377215@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Other · Nevermore Entertainment and Cabaret Berlin present th
- e darkest dance music of the last five decades: darkwave\, EBM\, industria
- l\, synthwave and post-punk\, with DJs Faith and Draris of RELOAD and host
-  Coffin Joe. From 9 p.m. to 3 a.m. · Discovered via Wherehouse\nSource: h
- ttps://www.rave.ca/en/event/57468/
-LOCATION:Cabaret Berlin\, 1982 Rue Sainte-Catherine E\, Montreal\, QC H2K 
- 2H8
-STATUS:CANCELLED
-URL:https://www.rave.ca/en/event/57468/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SPACELOFT ★ NYE DEC 31 ★ HOUSE PARTY - 1er ANNIVERSAIRE
-DTSTART;TZID=America/Toronto:20261231T210000
-DTSTAMP:20270101T195523Z
-UID:e7cfb64c0bb6bd70e21c697d4bd4@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2641
-LOCATION:Loft 14\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2641
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Ferias New Year
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:713468fc249de90e3956599795ff@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2615
-LOCATION:Système\, 7119 rue Saint-Hubert\, Montréal\, QC H2S 2N1
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2615
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A SayPlus NYE Party
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:6016a248ee009c1739b00244a492@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
- ww.venuepilot.co/en/events/201442/orders/new
-LOCATION:Casa del Popolo\, 4873 boul. Saint-Laurent\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://www.venuepilot.co/en/events/201442/orders/new
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Discorinho Extravaganza (NYE)
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:e0d17e61b83920c16625e00234a2@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2646
-LOCATION:Newspeak\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2646
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Discorinho Extravaganza: New Year's Eve
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270101T030000
-DTSTAMP:20270101T195523Z
-UID:740e3b9a98ebefcaaad626f47e87@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Disco · Bolarinho's disco night rings in the new year at News
- peak\, with 4NEY (USA) and Flleur\, from 10 p.m. to 3 a.m. Tickets are sol
- d out\; the ticket page has a waiting list. 18+. · Discovered via Whereho
- use\nSource: https://www.newspeakmtl.com/evenements/2026-12-31-discorinho-
- extravaganza-nouvel-an
-LOCATION:Newspeak\, 1403 Rue Sainte-Elisabeth\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://www.newspeakmtl.com/evenements/2026-12-31-discorinho-extravaga
- nza-nouvel-an
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HH presents: NYE 2027 with MUTEK - Marie Davidson\, Rose Kourts\, 
- Alan Harman\, Quan\, Naë
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:a7d70dcfc591b677ee8cec1e1b92@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2621
-LOCATION:Entrepôts Dominion\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2621
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYE - homeby6 RAVE
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:405f3e10c85fd3899a1f06fdacc0@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2652
-LOCATION:TBA\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2652
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYE 2027
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270101T030000
-DTSTAMP:20270101T195523Z
-UID:fdad6ea2d0470d60d00230f6b167@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:House\, Techno · NYE 2027 is a music event at Le Red Room. Ch
- eck the official event page for full details. · Discovered via Wherehouse
- \nSource: https://leredroom.com/evenements/
-LOCATION:Le Red Room\, 2037 Rue Saint-Denis\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://leredroom.com/evenements/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year's Eve: Magda\, Akufen\, Nathan Burns\, Artphorm b2b Dimit
- ry
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270101T060000
-DTSTAMP:20270101T195523Z
-UID:d02b2aa43a2fde09b6d0dc04d578@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Minimal House\, Minimal Techno\, Microhouse · Salon Daomé ri
- ngs in the new year with Magda\, Akufen\, Nathan Burns and Artphorm b2b Di
- mitry\, from 10 p.m. to 6 a.m.\, with a countdown and bubbly at midnight. 
- · Discovered via Wherehouse\nSource: https://www.rave.ca/en/event/57612/
-LOCATION:Salon Daomé\, 4465 Boulevard Saint-Laurent\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://www.rave.ca/en/event/57612/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nouvel An - NYE - Magda\, Akufen\, Nathan Burns\, Artphorm b2b Dim
- itry
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:580f7392f5a15c46be1765ac33cf@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2617
-LOCATION:Salon Daomé\, 4465 boul. Saint-Laurent\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2617
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OUTRAGE x OVERLOUD: NYE
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:bee0c00a9e77ed4c55687f16b1bf@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2620
-LOCATION:NWHR\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2620
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PAUZA\, Paskal Daze\, Mezz - NYE 2027
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:82ae5f6c3f2c2703dfa9e27f4cb2@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2624
-LOCATION:New City Gas\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2624
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RESO NONSTOP NYE: Tali Rose\, Duza\, Back5pin\, Colmee b2b DUROCHE
- R
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:e59869f38d2b0af0c33c410d958b@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2616
-LOCATION:Bar Datcha\, 98 av. Laurier O\, Montréal\, QC
-STATUS:CONFIRMED
-URL:https://boomboom.today/events/2616
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RESO NONSTOP NYE: Tali Rose\, Duza\, Back5pin\, Colmee b2b DUROCHE
- R
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270101T060000
-DTSTAMP:20270101T195523Z
-UID:b1f233700f5532dea19e27785923@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Hip-Hop · Buy tickets\, bottle service & guest list for RESO 
- NONSTOP NYE: Tali Rose\, Duza\, Back5pin\, Colmee b2b DUROCHER at Bar Datc
- ha in Montreal · Discovered via Wherehouse\nSource: https://app.discotech
- .me/events/38322720-reso-nonstop-nye-tali-rose-duza-back5pin-colmee-b2b-du
- rocher-at-bar-datcha
-LOCATION:Bar Datcha\, 98 Av. Laurier O\, Montreal\, QC\, CA
-STATUS:CANCELLED
-URL:https://app.discotech.me/events/38322720-reso-nonstop-nye-tali-rose-du
- za-back5pin-colmee-b2b-durocher-at-bar-datcha
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SAT NYE 2026 (ALL NIGHT)
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270101T060000
-DTSTAMP:20270101T195523Z
-UID:c08541867dcfe5096f9617b9f9ad@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:House\, Techno\, Bass · On New Year's Eve\, house\, techno an
- d bass music take over two floors at SAT\, from 10 p.m. to 6 a.m.\, with v
- isuals by Aphex Redditor and Mostly Noise. Tickets are sold out and none w
- ill be sold at the door. 18+. · Discovered via Wherehouse\nSource: https:
- //sat.qc.ca/en/events/sat-nye-2026
-LOCATION:SAT\, 1201 Boulevard Saint-Laurent\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://sat.qc.ca/en/events/sat-nye-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SAT NYE 2026 (ALL NIGHT)
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:59ba594e992190270b1a12995b94@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2618
-LOCATION:Société des arts technologiques\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2618
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vision : 29hours Non Stop
-DTSTART;TZID=America/Toronto:20261231T220000
-DTEND;TZID=America/Toronto:20270102T030000
-DTSTAMP:20270101T195523Z
-UID:50d626d678fdb7ea3e2b2fb5a50f@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Deep House\, Melodic House · Twenty-nine hours nonstop at Ste
- reobar\, from 10 p.m. on December 31 to 3 a.m. on January 2. On December 2
- 5\, the ticket for all 29 hours was reported sold out\; entry after 8 a.m.
-  or after 4 p.m. on January 1 was still on sale. 18+. · Discovered via Wh
- erehouse\nSource: https://app.discotech.me/events/38323154-vision-29hours-
- non-stop-at-stereo-bar
-LOCATION:Stereobar\, 856 Rue Sainte-Catherine E\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://app.discotech.me/events/38323154-vision-29hours-non-stop-at-st
- ereo-bar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:What So Not
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:a5bbcae8c2bbf4c9875d2a25304d@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Bass · What So Not at Newspeak on 2026-12-31. · Discovered v
- ia Wherehouse\nSource: https://www.universe.com/events/what-so-not-tickets
- -W6MCV0?ref=ticketmaster
-LOCATION:Newspeak\, 1403 Rue Sainte Elisabeth\, Montreal\, QC
-STATUS:CANCELLED
-URL:https://www.universe.com/events/what-so-not-tickets-W6MCV0?ref=ticketm
- aster
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⧖⧗✧ Nouvel An - BSX - NYE 2027 ✧⧗⧖
-DTSTART;TZID=America/Toronto:20261231T220000
-DTSTAMP:20270101T195523Z
-UID:0a0faf51c6af75a23ec730cb8141@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2653
-LOCATION:Bâtiment 7\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2653
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ravolution 27 - 3 floors / 3 rooms 12h non stop
-DTSTART;TZID=America/Toronto:20261231T230000
-DTSTAMP:20270101T195523Z
-UID:89dd0de471305d3f176061933174@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2654
-LOCATION:1088 rue Clark\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2654
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Renaissance NYE 2027 with Mira (Berlin)
-DTSTART;TZID=America/Toronto:20261231T230000
-DTSTAMP:20270101T195523Z
-UID:0a3b7b43242efe4b5665c0251ad3@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2619
-LOCATION:Fonderie Darling\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2619
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FLUSH NYE 2027
-DTSTART;TZID=America/Toronto:20270101T010000
-DTEND;TZID=America/Toronto:20270101T100000
-DTSTAMP:20270101T195523Z
-UID:cc3b5c00d0a8513ef5f3a9773694@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Other · An after-hours party from 1 to 10 a.m. with two dance
-  floors\, a quiet third room and a performance by Gerda Munsinger. On Dece
- mber 25\, general tickets for the whole night were sold out and entry afte
- r 6 a.m. was still on sale. The flyer keeps the address secr... · Discove
- red via Wherehouse\nSource: https://www.rave.ca/en/event/58956/
-LOCATION:Secret location\, SECRET LOCATION
-STATUS:CONFIRMED
-URL:https://www.rave.ca/en/event/58956/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYE: John Digweed - Simply City
-DTSTART;TZID=America/Toronto:20270101T010000
-DTEND;TZID=America/Toronto:20270101T090000
-DTSTAMP:20270101T195523Z
-UID:9470306e6ddeba82c0cf4b130734@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Melodic House\, Techno · John Digweed plays New Year's Eve at
-  Stereo\, with Simply City\, from 1 a.m. to 9 a.m. On December 25\, online
-  tickets were reported sold out. · Discovered via Wherehouse\nSource: htt
- ps://www.rave.ca/en/event/57537/
-LOCATION:Stereo\, 858 Rue Sainte-Catherine E\, Montreal\, QC
-STATUS:CONFIRMED
-URL:https://www.rave.ca/en/event/57537/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYE: John Digweed - Simply City
-DTSTART;TZID=America/Toronto:20270101T010000
-DTSTAMP:20270101T195523Z
-UID:f1c80c57e66fc29d4450ddba5846@montreal-independent-music
-CATEGORIES:Independent Music\,Experimental Music
-DESCRIPTION:Electronic / nightlife listing. The event page links to the or
- iginal ticket source\, including Resident Advisor when available.\nSource:
-  https://boomboom.today/events/2632
-LOCATION:Stereo\, Montréal\, QC
-STATUS:CANCELLED
-URL:https://boomboom.today/events/2632
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Haïti Independence Day: NO SUGAR Raylhem\, Jey Syano & More
 DTSTART;TZID=America/Toronto:20270101T220000
 DTEND;TZID=America/Toronto:20270102T040000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c1fd5eec84a7a7253ba026047b78@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · Buy tickets\, bottle service & guest list for Haïti 
@@ -438,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:Re:start
 DTSTART;TZID=America/Toronto:20270101T220000
 DTEND;TZID=America/Toronto:20270102T024500
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:cb496f90384cb856954704eec4d6@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Eventfly starts the year at Le Red Room with
@@ -452,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Day 1: Chus & Ceballos (All Night Long)
 DTSTART;TZID=America/Toronto:20270101T235900
 DTEND;TZID=America/Toronto:20270102T090000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:1ec4a6c5a63d6f2d9217e748fb0a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Tech House\, House · Chus & Ceballos play Stereo all night lo
@@ -465,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Day 1: Chus & Ceballos (All Night Long)
 DTSTART;TZID=America/Toronto:20270101T235900
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:54d751290c934434a20fac83a7f5@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Electronic / nightlife listing. The event page links to the or
@@ -479,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Chus & Ceballos | Joubin Mova
 DTSTART;TZID=America/Toronto:20270102T220000
 DTEND;TZID=America/Toronto:20270103T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:249a3603e597ef26afeea5dc2819@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Tech House\, House · Chus & Ceballos | Joubin Mova is a music
@@ -495,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Chus & Ceballos: Stereobar Closing Night
 DTSTART;TZID=America/Toronto:20270102T220000
 DTEND;TZID=America/Toronto:20270103T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:1a7c5d6d319b22feabe01f80375e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Tech House\, House · The last night at Stereobar before it cl
@@ -510,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:GIRLS TRIP: Pretty Privilege\, Tom Marsi
 DTSTART;TZID=America/Toronto:20270102T220000
 DTEND;TZID=America/Toronto:20270103T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:ce31c520f0ab24b0fc366b893836@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Bass · Buy tickets\, bottle service & guest list for GIRLS TR
@@ -526,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Psychazm & Whyper
 DTSTART;TZID=America/Toronto:20270102T220000
 DTEND;TZID=America/Toronto:20270103T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:89949e5c200c6203b9e10246bed2@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Alpha Squadron presents Psychazm\, Whyper an
@@ -540,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Mathew Jonson (Live)\, Vincent Lemieux
 DTSTART;TZID=America/Toronto:20270102T223000
 DTEND;TZID=America/Toronto:20270103T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:6f82dde0dabedef13532ad5dc27e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Minimal House\, Minimal Techno\, Microhouse · Mathew Jonson p
@@ -555,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:Day 2: Stephan Bodzin (Live) - Layla Benitez - Jesse Zotti
 DTSTART;TZID=America/Toronto:20270102T235900
 DTEND;TZID=America/Toronto:20270103T100000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:8b2ae241e39efd5566b7a11b86b8@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Deep House\, Techno · The Saturday of Stereo's New Ye
@@ -569,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Hard Watch
 DTSTART;TZID=America/Toronto:20270104T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c537e231675a4ce09dab386d9687@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -581,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ryosuke Kiyasu [performance solo au snare drum]
 DTSTART;TZID=America/Toronto:20270105T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:95533843fd938bb5fc2c2cee0879@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -593,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dumb Chamber + Languid Splendour + Event Cloak + Widdershins
 DTSTART;TZID=America/Toronto:20270106T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:926cebff7d9dbcdf09ade332568f@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -605,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zoë Aqua & her Transylvanian String Band
 DTSTART;TZID=America/Toronto:20270107T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e47338d2a88a810f010d866b9076@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -617,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6ODEM3+ Joseph Lorange
 DTSTART;TZID=America/Toronto:20270107T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b1a650e89a67610c318b79f644d2@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -630,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Bass Warfare
 DTSTART;TZID=America/Toronto:20270107T220000
 DTEND;TZID=America/Toronto:20270108T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7f08db63a6b3124e7854d9db685a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Bass · Pixel Production's bass night at Le Red Room\, with fi
@@ -643,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pony Power
 DTSTART;TZID=America/Toronto:20270108T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:512c905a0b8c60232aacf53fe568@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -655,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soireé Part lll
 DTSTART;TZID=America/Toronto:20270108T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:1845bf5436383bffaefe826b4c04@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -668,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:A.C.I.D (Always Craving Intense Drops)
 DTSTART;TZID=America/Toronto:20270108T220000
 DTEND;TZID=America/Toronto:20270109T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:ce46d4a48d1cfeecfb8576f0bf2f@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · RZNCE's techno and bounce night is back at Le Red Ro
@@ -681,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Out of Love
 DTSTART;TZID=America/Toronto:20270109T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:91bb34c7013aef284c838f683bc2@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -693,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oiseau de Proie\, Tall Shadows\, Widdershins
 DTSTART;TZID=America/Toronto:20270109T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e5e12c50ed68840f8ac0fe96d0fe@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -706,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:PARTY 80e ANNIVERSAIRE de STEPHEN BARRY With The STEPHEN BARRY BAN
  D and SPECIAL GUESTS
 DTSTART;TZID=America/Toronto:20270109T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:af9ea6a8868fb938f47f3eb0fbcb@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -718,7 +307,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thank God for the Rain : A Castle to Hold Album Release Show
 DTSTART;TZID=America/Toronto:20270109T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:73f75a6072b4413a57fddd91fc1a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -730,7 +319,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rachel Dara + Loche Nisse Monster + Niivi
 DTSTART;TZID=America/Toronto:20270109T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7d192523ada8a0c5c0a60de6e541@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Source: https://quaidesbrumes.ca/evenements/rachel-dara-loche-
@@ -744,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle Winter 2027 - Sat\, Jan 9
 DTSTART;TZID=America/Toronto:20270109T220000
 DTEND;TZID=America/Toronto:20270110T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:36d0aaf27f71e06dde035dc10871@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · This winter\, the dome is where it’s at. From Janua
@@ -760,7 +349,7 @@ SUMMARY:Dômesicle x Chez.Kito.Kat Records - Nene H • Safia Nihil • Vi
  vian Li (live)
 DTSTART;TZID=America/Toronto:20270109T220000
 DTEND;TZID=America/Toronto:20270110T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2f36b0c3a38275ef363993248640@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno\, Ambient · We’re kicking off the Dômesicle season 
@@ -778,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:Unison Vol.4
 DTSTART;TZID=America/Toronto:20270109T220000
 DTEND;TZID=America/Toronto:20270110T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:cd313649d50c899c2600bb2fd67b@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Techno · A night played only on vinyl\, from house to
@@ -793,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Mark Farina\, Max Hebert
 DTSTART;TZID=America/Toronto:20270109T223000
 DTEND;TZID=America/Toronto:20270110T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:32caabe162dcb1d5421c558394e3@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Jazz · Mark Farina\, Max Hebert at Salon Daomé. · D
@@ -805,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Keenan Trevon: Flowers After Dark Tour
 DTSTART;TZID=America/Toronto:20270110T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:677063a3d48defce2983d1baab96@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://t
@@ -819,7 +408,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WaveLink
 DTSTART;TZID=America/Toronto:20270110T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e65a18e3a18544bcb638acfd3d8b@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -831,7 +420,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FROUSSARD + djmi
 DTSTART;TZID=America/Toronto:20270110T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b9b9496f65f05f7d1bd4d90b4995@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Source: https://quaidesbrumes.ca/evenements/froussard-djmi/
@@ -842,7 +431,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les soirées SONOTUBE (1 de 3)
 DTSTART;TZID=America/Toronto:20270113T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:5200a588e546f26d6301e3e459fe@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://t
@@ -856,7 +445,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MILK TIGER\, Sarah Rossy
 DTSTART;TZID=America/Toronto:20270113T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:50e870f7cb5a143cc136d3a8c85f@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -868,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ekka\, Kill Daizy\, Shriya J: '27 Stomp
 DTSTART;TZID=America/Toronto:20270114T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:9a0a9f8e2607dd50175e5a8d2fef@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -881,7 +470,7 @@ BEGIN:VEVENT
 SUMMARY:007 By Project MEDIA
 DTSTART;TZID=America/Toronto:20270114T220000
 DTEND;TZID=America/Toronto:20270115T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:fcd1593ddde109eb6f8ecdc15579@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · 007 By Project MEDIA at Le Red Room. · Discovered vi
@@ -893,7 +482,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Hallways\, Similar Senses & Paix de Printemps
 DTSTART;TZID=America/Toronto:20270115T190000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:da294b48f004d7964561dc723fdf@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -905,7 +494,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Durs Coeurs w/ Young Blades + Guests
 DTSTART;TZID=America/Toronto:20270115T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b47e39f17777275a7d9e843cf571@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -918,7 +507,7 @@ BEGIN:VEVENT
 SUMMARY:SLAPPED Salon Daomé – Celebrating The Many Faces Of SLAPPED
 DTSTART;TZID=America/Toronto:20270115T223000
 DTEND;TZID=America/Toronto:20270116T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:53bb4a89acb865e435e39c8ff1e0@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · SLAPPED Salon Daomé – Celebrating The Many Faces O
@@ -931,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Li'l Andy (full band & album launch) with Erika Angell
 DTSTART;TZID=America/Toronto:20270116T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:34b47fb247314467c344039bb2ae@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -944,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:PUGGY BEALES - Snip the Vine EP release show w/ Chloé Jara-Buto\,
   Vitamin Pink
 DTSTART;TZID=America/Toronto:20270116T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:517ff8f127dab766ddbdfab5543e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -956,7 +545,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rook Musique
 DTSTART;TZID=America/Toronto:20270116T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:31f0de60314829221965b14b7ed7@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -969,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:Disrupt: Zeydax invites Jisatsu [USA]
 DTSTART;TZID=America/Toronto:20270116T220000
 DTEND;TZID=America/Toronto:20270117T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:211a37ed3b8218eb90cbf3116def@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · Disrupt: Zeydax invites Jisatsu [USA] is a music even
@@ -983,7 +572,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle Winter 2027 - Sat\, Jan 16
 DTSTART;TZID=America/Toronto:20270116T220000
 DTEND;TZID=America/Toronto:20270117T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:8408a99e6296b9ff63b3abcc919e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · This winter\, the dome is where it’s at. From Janua
@@ -998,7 +587,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle x Homegrown Harvest - Ciel • Lia Plutonic
 DTSTART;TZID=America/Toronto:20270116T220000
 DTEND;TZID=America/Toronto:20270117T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:f77cfda8ff99b05210aee604b3b2@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Techno\, Bass · We’re teaming up with Montreal’s 
@@ -1014,7 +603,7 @@ BEGIN:VEVENT
 SUMMARY:H ii Regions + ⛈🛰⛈ (weather Satellite) + Lily Finnegan ( dr
  ums ) + Sam Shalabi ( guitar )
 DTSTART;TZID=America/Toronto:20270117T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:0a846341d165da753121554832cd@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1026,7 +615,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:@ avec Wendy Eisenberg
 DTSTART;TZID=America/Toronto:20270118T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:cba5fda566e14c4f09a3a225541d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1038,7 +627,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pilot's Sudden Death + Devon Gillingham
 DTSTART;TZID=America/Toronto:20270120T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:414e607e89d7b8141071b36a6dc1@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1050,7 +639,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Again but in MTL: Thee Male Nurse / Modevile / Mr. Power / Caro. D
 DTSTART;TZID=America/Toronto:20270122T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e024baddfc3617aa30de3b74ef07@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1062,7 +651,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Madior and Friends PT.2
 DTSTART;TZID=America/Toronto:20270122T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c9920d91fb6b72def4e323a5a1ff@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1075,7 +664,7 @@ BEGIN:VEVENT
 SUMMARY:Club SAT x Bijou - Moopie • Lis Dalton b2b Sako
 DTSTART;TZID=America/Toronto:20270122T220000
 DTEND;TZID=America/Toronto:20270123T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:99ecc1c84bf5b7ecef4f83cf743d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Techno · Club SAT teams up with Montreal queer collec
@@ -1091,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:NØR Experience Montréal
 DTSTART;TZID=America/Toronto:20270122T220000
 DTEND;TZID=America/Toronto:20270123T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:0473c8218910981e4893e86a43eb@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · NØR 001 - ÉDITION FONDATEURS Montréal accueille un
@@ -1108,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Igloofest Montréal
 DTSTART;TZID=America/Toronto:20270123T000000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:441e85c06c9c05fef2da7b2c7e21@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Electronic / nightlife listing. The event page links to the or
@@ -1122,7 +711,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle Winter 2027 - Sat\, Jan 23
 DTSTART;TZID=America/Toronto:20270123T220000
 DTEND;TZID=America/Toronto:20270124T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:0065aabd84d011a5123510024ab8@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · This winter\, the dome is where it’s at. From Janua
@@ -1138,7 +727,7 @@ SUMMARY:Dômesicle x Format x OCTOV - Measure Divide • KORVN • Esther
  Côté
 DTSTART;TZID=America/Toronto:20270123T220000
 DTEND;TZID=America/Toronto:20270124T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:71f1190d3dc98015df488ffe803e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · The dome goes full TECHNO with Measure Divide\, KORV
@@ -1154,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:ZORZA's ''internet niche fame Tour''
 DTSTART;TZID=America/Toronto:20270123T220000
 DTEND;TZID=America/Toronto:20270124T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:a7903632d05392b68b622237e9ad@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · ZORZA's ''internet niche fame Tour'' INVITÉ(E)S · 
@@ -1168,7 +757,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Showman & Coole – The Lonesome Ace Brothers
 DTSTART;TZID=America/Toronto:20270124T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:eb555c818f9e11fc91ded5250ab0@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Après vingt-cinq ans et des milliers de concerts au sein ...
@@ -1186,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:katzpascale at Newspeak
 DTSTART;TZID=America/Toronto:20270125T000000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7104d93c6261c1d142446384f6e0@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Electronic / nightlife listing. The event page links to the or
@@ -1201,7 +790,7 @@ BEGIN:VEVENT
 SUMMARY:KatzPascale
 DTSTART;TZID=America/Toronto:20270125T190000
 DTEND;TZID=America/Toronto:20270125T223000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:98c4378e07315eb31ac4de65ca55@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Jazz · KatzPascale ridgeclub (TOUS ÂGES) · Discovered via W
@@ -1215,7 +804,7 @@ BEGIN:VEVENT
 SUMMARY:Clarion
 DTSTART;TZID=America/Toronto:20270126T190000
 DTEND;TZID=America/Toronto:20270126T220000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:42b14dc0d243957b8c797c68b1fc@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · Clarion No Waves (TOUS ÂGES) · Discovered via Where
@@ -1227,7 +816,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Through Line\, GoldPeach & Exiled to Life
 DTSTART;TZID=America/Toronto:20270126T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:ac66a3fb54205f3a075e8aaa5932@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1240,7 +829,7 @@ BEGIN:VEVENT
 SUMMARY:Milage : Les enfants vont être corrects (lancement) avec Kim Sava
  rd
 DTSTART;TZID=America/Toronto:20270127T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c1662b5906bf9e4c27919941ff3d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1252,7 +841,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Filet Désert + P.Sallafranque
 DTSTART;TZID=America/Toronto:20270127T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:5b0067875e11bcec5c2d407aa274@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Source: https://quaidesbrumes.ca/evenements/filet-desert-p-sal
@@ -1264,7 +853,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hayden + Invité(e)s
 DTSTART;TZID=America/Toronto:20270128T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2e2eaf2db8f7c2e47066edc57af6@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Pop · Rock · Data: Has Things (hasthings.com)\, ODbL 1.0\nSo
@@ -1276,7 +865,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Woody à la Casa Del Popolo
 DTSTART;TZID=America/Toronto:20270128T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:9d4e2ddedd58645c4a9623b5df91@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1289,7 +878,7 @@ BEGIN:VEVENT
 SUMMARY:Ascension
 DTSTART;TZID=America/Toronto:20270128T220000
 DTEND;TZID=America/Toronto:20270129T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:742bfe266c95dc9112e9989dd23d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · Four artists from Ottawa and Montréal play differen
@@ -1302,7 +891,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bog Wench + Kingdom of Birds + The Shoppe
 DTSTART;TZID=America/Toronto:20270129T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:fb794e36f40ec17e2d831c891d24@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1314,7 +903,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Proleter w/ Special Guests
 DTSTART;TZID=America/Toronto:20270129T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:53fa8d314fa3aaeed4f717c6483e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1326,7 +915,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Andy Stott
 DTSTART;TZID=America/Toronto:20270129T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:53aa4896c7111fa47bcadbc79eca@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno\, Experimental · Blue Skies Turn Black and NEON presen
@@ -1339,7 +928,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kamilou + Valery Vaughn
 DTSTART;TZID=America/Toronto:20270129T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:03c5dd7cad5e480004f0a6356a75@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Soluté Records présente le double lancement d'album de Kamil
@@ -1352,7 +941,7 @@ BEGIN:VEVENT
 SUMMARY:DJ Swisha
 DTSTART;TZID=America/Toronto:20270129T220000
 DTEND;TZID=America/Toronto:20270130T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:cf399e998a7580f39ec87d967c68@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Footwork\, Bass · DJ Swisha INVITÉ(E)S · Discovered via Whe
@@ -1366,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:EVENTFLY X DEEPSOUND : Melek et jvsm
 DTSTART;TZID=America/Toronto:20270129T220000
 DTEND;TZID=America/Toronto:20270130T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:d603c0378374721628770a5094db@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Put on by Eventfly\, who play dubstep and ba
@@ -1379,7 +968,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:5@7 Ash Lex + Dear Brokens
 DTSTART;TZID=America/Toronto:20270130T170000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7dc6b8c31ef332d6af0fd0c5a67a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Ash Lex (trio)\nhttps://ashlex.bandcamp.com/album/trees-bones-
@@ -1392,7 +981,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Klangkarussell Live: Americas 2027 Tour
 DTSTART;TZID=America/Toronto:20270130T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:a19bc6345de669342f7d78306f45@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Melodic House\, Deep House · MODO-LIVE presents: Klangkarusse
@@ -1405,7 +994,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SILENCIO! + Pomegranate + WAG
 DTSTART;TZID=America/Toronto:20270130T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:4af6f4d452d435bad8698514ffeb@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1417,7 +1006,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tom Gershwin Quartet
 DTSTART;TZID=America/Toronto:20270130T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2dba8c7ab46b07ac8b88eb2f9afb@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1430,7 +1019,7 @@ BEGIN:VEVENT
 SUMMARY:Clair Obscur: Offshade X Frx
 DTSTART;TZID=America/Toronto:20270130T220000
 DTEND;TZID=America/Toronto:20270131T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:cbe1c8bd0ae3d72e524c5f937c76@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Other · Clair Obscur: Offshade X Frx at Le Red Room. · Disco
@@ -1443,7 +1032,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle x GLOSS - Frankie Teardrop • ZDBT • Syd Woz
 DTSTART;TZID=America/Toronto:20270130T220000
 DTEND;TZID=America/Toronto:20270131T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c0fd4b5c17b67dcb80d94ad043d0@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Electro · We’re throwing this one with GLOSS\, the new Mont
@@ -1459,7 +1048,7 @@ BEGIN:VEVENT
 SUMMARY:Cormac
 DTSTART;TZID=America/Toronto:20270130T230000
 DTEND;TZID=America/Toronto:20270131T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:24454030622533895a879d6d4303@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Disco · cormac INVITÉ(E)S **SERVICE ALCOOL PROLONGÉ
@@ -1472,7 +1061,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Grippin
 DTSTART;TZID=America/Toronto:20270131T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:054ec05501c3b0a3abdaf32cf61f@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1484,7 +1073,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:No Codes + Diva Miro
 DTSTART;TZID=America/Toronto:20270131T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7746db705598bf0cbcd184a26dc7@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:CHORDLESS MTL — No Codes + Diva Miro\n21 h — ...\nSource: 
@@ -1496,7 +1085,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tara Clerkin Trio + Hélène Barbier
 DTSTART;TZID=America/Toronto:20270202T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:f19eeb77b3991165b3c200e40ac5@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Alternative · Data: Has Things (hasthings.com)\, ODbL 1.0\nSo
@@ -1511,7 +1100,7 @@ BEGIN:VEVENT
 SUMMARY:Groove Club
 DTSTART;TZID=America/Toronto:20270204T220000
 DTEND;TZID=America/Toronto:20270205T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:4dd8a2304326e34f7c7a9acef7ef@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · One night of hardgroove techno on a PK Sound system 
@@ -1525,7 +1114,7 @@ BEGIN:VEVENT
 SUMMARY:ROMAIN GARCIA (DJ set)
 DTSTART;TZID=America/Toronto:20270205T220000
 DTEND;TZID=America/Toronto:20270206T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:226b8c1bf1b0e292f123d3732209@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Melodic House · ROMAIN GARCIA (DJ set) Présenté par (Avec) 
@@ -1541,7 +1130,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Adam Baldwin
 DTSTART;TZID=America/Toronto:20270206T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e84a1c0393935b94c2b9ab59511b@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Folk · Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: h
@@ -1553,7 +1142,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hockitay - Live at Casa del Popolo (+ Maybe Babs)
 DTSTART;TZID=America/Toronto:20270206T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:3a5d97de0f1b3b7ff56c6e6749dc@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1566,7 +1155,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle - Jacques Greene • Cirque Cosmic
 DTSTART;TZID=America/Toronto:20270206T220000
 DTEND;TZID=America/Toronto:20270207T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:4891eeab5681b0f4d826c9fa6588@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Techno\, Bass · With jg\, Jacques Greene delivers his
@@ -1582,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:HILLS
 DTSTART;TZID=America/Toronto:20270206T230000
 DTEND;TZID=America/Toronto:20270207T040000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:0426d6237f97d31c1ea4cab83efa@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House · hills INVITÉ(E)S · Discovered via Wherehouse\nSourc
@@ -1594,7 +1183,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Us Against The World
 DTSTART;TZID=America/Toronto:20270207T190000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:740cbc6f00dd4771357059011e43@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1606,7 +1195,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Morgan Garrett avec/ Perfect Outfit & Dumb Chamber
 DTSTART;TZID=America/Toronto:20270208T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:4cc0a82d9ab8fc8e5b3feee2efa3@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1618,7 +1207,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Satya - A Note To Myself
 DTSTART;TZID=America/Toronto:20270209T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:50467de46cda530afd0243d4004e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1630,7 +1219,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les soirées SONOTUBE (2 de 3)
 DTSTART;TZID=America/Toronto:20270210T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b9ae4f6918df5a85e320dbe120ea@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://t
@@ -1645,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:Northern Invasion 2027 Thursday Day-Party w/ SHRQ
 DTSTART;TZID=America/Toronto:20270211T150000
 DTEND;TZID=America/Toronto:20270211T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:3b60b059a0217c54f855d7e592f2@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Put on by Alpha Squadron\, who play dubstep 
@@ -1659,7 +1248,7 @@ BEGIN:VEVENT
 SUMMARY:MODESELEKTOR
 DTSTART;TZID=America/Toronto:20270211T200000
 DTEND;TZID=America/Toronto:20270211T220000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b17bd69b06737b34a4befdbd062a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno\, Electro · MODESELEKTOR Présenté par (Avec) Courage
@@ -1675,7 +1264,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muhoza + Jaywood + Guests
 DTSTART;TZID=America/Toronto:20270211T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:988d97c2d9b98c18a637ab920438@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1687,7 +1276,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:No Joy + Xela Edna + Billie Lynx
 DTSTART;TZID=America/Toronto:20270211T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:524f6e62465c78fa19134ce56ddf@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1699,7 +1288,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BIG SIS + Virginie B + Zéa Calla
 DTSTART;TZID=America/Toronto:20270211T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:6a5827f861876d8c80b7bc93074a@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1712,7 +1301,7 @@ BEGIN:VEVENT
 SUMMARY:Northern Invasion 2027 Friday Day-Party w/ BLVCKHOUND
 DTSTART;TZID=America/Toronto:20270212T130000
 DTEND;TZID=America/Toronto:20270212T180000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:00f98a132b5a3effd303bc6adc69@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Put on by Alpha Squadron\, who play dubstep 
@@ -1725,7 +1314,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zoon + Pnoom + Ways of Hiding
 DTSTART;TZID=America/Toronto:20270212T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:ac5be7c8c75bd5bd42ffa33aef41@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1737,7 +1326,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:U.S. Girls + Birds of Prrrey + Baby Berserk
 DTSTART;TZID=America/Toronto:20270212T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e8375c4f469d6ee02943507bfbb5@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1749,7 +1338,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nelligan + Jed Arbour + Carences
 DTSTART;TZID=America/Toronto:20270212T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2f0eaf2b74d1036f68c2028504a3@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1762,7 +1351,7 @@ BEGIN:VEVENT
 SUMMARY:All Night - DJ Hell (DE) • DJ Mini • Sierra
 DTSTART;TZID=America/Toronto:20270212T220000
 DTEND;TZID=America/Toronto:20270213T050000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:eb2de052fdafa26b90defcffa3ed@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Electro · An All Night diving into the roots of electroclash 
@@ -1778,7 +1367,7 @@ BEGIN:VEVENT
 SUMMARY:Northern Invasion 2027 Saturday Day-Party w/ YUNIT.
 DTSTART;TZID=America/Toronto:20270213T130000
 DTEND;TZID=America/Toronto:20270213T180000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:6d4f23a424af42251ed6f3b8eefd@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Dubstep\, Bass · Put on by Alpha Squadron\, who play dubstep 
@@ -1791,7 +1380,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anna Arrobas + Scarlett Rose + ebb
 DTSTART;TZID=America/Toronto:20270213T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:7e09926c39bb31cc2baf21687ca0@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1803,7 +1392,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Toody Cole & Her Band + Retail Simps + Lemongrab
 DTSTART;TZID=America/Toronto:20270213T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:23a4e375fc68e18725f1dd05ad53@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1815,7 +1404,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Slash Need + GENRE IS DEATH + Johny Couteau
 DTSTART;TZID=America/Toronto:20270213T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:e51abe0edc2ec48546ffdb67ce2c@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1828,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:What So Not
 DTSTART;TZID=America/Toronto:20270213T210000
 DTEND;TZID=America/Toronto:20270213T233000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:53db226a9874ea0a2ed7723f4f1d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Bass · What So Not INVITÉ(E)S · Discovered via Wherehouse\n
@@ -1841,7 +1430,7 @@ BEGIN:VEVENT
 SUMMARY:Dômesicle x Ferias - Alina b2b Guthrie
 DTSTART;TZID=America/Toronto:20270213T220000
 DTEND;TZID=America/Toronto:20270214T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:8b975748ffb5e7ea1350b42e5f7e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House · The Ferias crew takes over the dome with Alina b2b Gu
@@ -1856,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:ST-VALENTIN – Joe Evil Piano Show avec Vincent Peake + Steve & G
  inie Jackson (Soirée Candle Punk)
 DTSTART;TZID=America/Toronto:20270214T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:8a4c5703666c375c4a3484aa45eb@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Le 14 février\, on aura droit à une soirée intime ...\nSour
@@ -1868,7 +1457,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Staggers and Jaggs + Smoke Spell + Santosh Lalonde
 DTSTART;TZID=America/Toronto:20270217T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c254333eeae87ee775aee8ee04a5@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Source: https://quaidesbrumes.ca/evenements/the-staggers-and-j
@@ -1881,7 +1470,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sïan Able + ATOEM
 DTSTART;TZID=America/Toronto:20270219T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:50c9c6fa1027ed0913a5083d0a9f@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Le Phoque OFF présente SÏAN ABLE & ATOEM!\n\nVous ne pouvez 
@@ -1894,7 +1483,7 @@ BEGIN:VEVENT
 SUMMARY:Techno Seasons: Winter 2027
 DTSTART;TZID=America/Toronto:20270219T220000
 DTEND;TZID=America/Toronto:20270220T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2d902b83492f51f4930f32b68f2e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · Techno Seasons: Winter 2027 at Le Red Room. · Disco
@@ -1907,7 +1496,7 @@ BEGIN:VEVENT
 SUMMARY:Romare (LIVE)
 DTSTART;TZID=America/Toronto:20270220T190000
 DTEND;TZID=America/Toronto:20270220T220000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c2f8271aa29ee928de565f3fb547@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Experimental · romare (live) INVITÉ(E)S · Discovere
@@ -1921,7 +1510,7 @@ BEGIN:VEVENT
 SUMMARY:1460bpm X Esc
 DTSTART;TZID=America/Toronto:20270220T220000
 DTEND;TZID=America/Toronto:20270221T060000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:c59544d3b7685d60c2672250aa10@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Hard Techno\, Techno · 1460bpm X Esc at Esc. · Discovered vi
@@ -1935,7 +1524,7 @@ SUMMARY:Dômesicle x Kizi Garden - K2D3 b2b Waner • Anatohl (live) • I
  nside Blur (live) • Naïko
 DTSTART;TZID=America/Toronto:20270220T220000
 DTEND;TZID=America/Toronto:20270221T030000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:2550e3dfc3d8fc6cf4c6d2059ac6@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Deep House\, House\, Techno · Franco-Canadian label Kizi Gard
@@ -1949,7 +1538,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Quinteto Nuevo CD Launch
 DTSTART;TZID=America/Toronto:20270223T180000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:86e6c23cd3542e364a2c0cef9bec@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1961,7 +1550,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Quickly\, Quickly
 DTSTART;TZID=America/Toronto:20270224T193000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:fe0e896ce176657a8d79f5900639@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1973,7 +1562,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:mokina (+ friends) Jardim Celeste Album Launch
 DTSTART;TZID=America/Toronto:20270225T200000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:32b03e3d64ec3a0b13c9bcd0ac90@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -1985,7 +1574,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jonah Yano
 DTSTART;TZID=America/Toronto:20270227T083000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:6d107a4d6da9975aefc1de9c4c2e@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Alternative · Indie Rock · Data: Has Things (hasthings.com)
@@ -1997,7 +1586,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jonah Yano
 DTSTART;TZID=America/Toronto:20270227T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:96522e568a44cb066671983bbc3d@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Alternative · Indie Rock · Data: Has Things (hasthings.com)
@@ -2009,7 +1598,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lucas Mason: The Take My Time Tour (extended)
 DTSTART;TZID=America/Toronto:20270227T210000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:4b90b11e8c23b0d3a966341d1469@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
@@ -2022,7 +1611,7 @@ BEGIN:VEVENT
 SUMMARY:Luminarium 03
 DTSTART;TZID=America/Toronto:20270227T210000
 DTEND;TZID=America/Toronto:20270228T080000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:b9e4c2509931d8a734b38a350121@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Techno · An all-night party with a main stage\, a techno room
@@ -2038,7 +1627,7 @@ BEGIN:VEVENT
 SUMMARY:Devault
 DTSTART;TZID=America/Toronto:20270227T230000
 DTEND;TZID=America/Toronto:20270228T040000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:a4dd5ac42d823468789692299e42@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:House\, Tech House · devault INVITÉ(E)S · Discovered via Wh
@@ -2051,7 +1640,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tarikuna
 DTSTART;TZID=America/Toronto:20270228T203000
-DTSTAMP:20270101T195523Z
+DTSTAMP:20270102T062931Z
 UID:ac8f60fc107c9bf541beae6bb4c1@montreal-independent-music
 CATEGORIES:Independent Music\,Experimental Music
 DESCRIPTION:Data: Has Things (hasthings.com)\, ODbL 1.0\nSource: https://w
